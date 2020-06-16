@@ -1,5 +1,5 @@
 # Universidad Técnica Particular de Loja
-![Logo](img/logoUTPL.png)
+![](https://github.com/Shomira/Proyecto-PAvanzada/blob/master/img/logoUTPL.png?raw=true)
 ### INGENIERÍA EN CIENCIAS DE LA COMPUTACIÓN
 ### Programación Avanzada
 ### Integrantes:

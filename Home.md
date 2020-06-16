@@ -3,11 +3,11 @@
 ### INGENIERÍA EN CIENCIAS DE LA COMPUTACIÓN
 ### Programación Avanzada
 ### Integrantes:
-+ Leonardo Aguilar
+................................**Leonardo Aguilar**
 
-+ Shomira Rosales
+................................**Shomira Rosales**
 ### Docente:
-+ Ing. Jorge Lopez
-### Ciclo
-+ 4
+................................**Ing. Jorge Lopez**
+### Ciclo:
+................................**4**
 ### Abril / Agosto 2020

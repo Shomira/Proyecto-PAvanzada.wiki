@@ -37,9 +37,8 @@ Falta de orden, texto no estructurado
 Tienen una alta influencia en cuanto a el análisis para la recopilación de datos
 
 ***
-***
 
-#Apache Spark
+# Apache Spark
 
 **Es un motor de análisis unificado para el procesamiento de datos a gran escala**, introducido a por la empresa Apache Software Foundation. Esta basado en Hadoop MapReduce tomando en cuenta que se considera la velocidad como clave en el Big Data con Apache Spark permite dividir un trabajo para poder paralelizar los procesos del mismo, es por eso que cuando  se procesa una gran cantidad de datos se lo divide  y una maquina trabaje  cada una de las partes  luego se podrá unir.
 

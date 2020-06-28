@@ -51,7 +51,7 @@ Spark está programado  para ofrecer API amigables en Scala, Java, Python y SQL,
 * **Modularidad:** Divide un programa en módulos pequeños que puedan ejecutarse  por separado pero que se combinan entre sí.
 * **Extensibilidad:** Es muy flexible al leer archivos de datos.
 
-#Análisis Exploratorio de Datos
+# Análisis Exploratorio de Datos
 
 Conocido por sus siglas en inglés EDA (Exploratory Data Analisys) es un procedimiento cuyo objetivo es proporcionar una visión mas detallada y precisa de una colección de datos organizados. Desde un punto de vista más técnico, el EDA se caracteriza por el empleo de procedimientos analíticos y descriptivos de carácter gráfico o semi gráfico para mostrar mejor todas las particularidades y carácteres de las variables, exponiendo el comportamiento típico o atípico de estos.
 

@@ -51,6 +51,21 @@ Spark está programado  para ofrecer API amigables en Scala, Java, Python y SQL,
 * **Modularidad:** Divide un programa en módulos pequeños que puedan ejecutarse  por separado pero que se combinan entre sí.
 * **Extensibilidad:** Es muy flexible al leer archivos de datos.
 
+## Componentes
+El framework de Apache Spark cuenta con 5 principales componentes
+### Spark Core 
+Es la base o conjunto de librerías donde se apoya el resto de módulos. Es el núcleo del framework.
+### Spark SQL
+Es el módulo para el procesamiento de datos estructurados y semi-estructurados. Con este módulo vamos a poder transformar y realizar operaciones sobre los RDD o los dataframes. Está pensado exclusivamente para el tratamiento de los datos.
+### Spark Streaming
+Es el que permite la ingesta de datos en tiempo real. Si tenemos una fuente, por ejemplo Kafka o Twitter, con este módulo podemos ingestar los datos de esa fuente y volcarlos a un destino. Entre la ingesta de datos y su volcado posterior, podemos tener una serie de transformaciones.
+### Spark MLLib
+Es una librería muy completa que contiene numerosos algoritmos de Machine Learning, tanto de clusterización, clasificación, regresión, etc. Nos permite, de una forma amigable, poder utilizar algoritmos de Machine Learning.
+### Spark Graph
+Permite el procesamiento de grafos (DAG). No permite pintar grafos, sino que permite crear operaciones con grafos, con sus nodos y aristas, e ir realizando operaciones.
+
+***
+
 # Análisis Exploratorio de Datos
 
 Conocido por sus siglas en inglés EDA (Exploratory Data Analisys) es un procedimiento cuyo objetivo es proporcionar una visión mas detallada y precisa de una colección de datos organizados. Desde un punto de vista más técnico, el EDA se caracteriza por el empleo de procedimientos analíticos y descriptivos de carácter gráfico o semi gráfico para mostrar todas las particularidades y caracteres de las variables, exponiendo el comportamiento típico o atípico de estos.

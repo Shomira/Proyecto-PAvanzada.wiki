@@ -63,6 +63,11 @@ Para realizar un correcto EDA tomamos en cuenta 2 etapas:
 ### Medición y Descripción
 
 Esta se la realiza mediante la estadística descriptiva, obteniendo de nuestros datos valores como media, mediana, máximos, mínimos, frecuencia, desviación estándar, entre otros. Los cuales proveerán nociones que describen el comportamiento de cada variable.
+
+Al ser estadística descriptiva, en esta etapa se limita a sacar las características de los datos existentes, sin realizar ninguna conclusión sobre la población total de la cual fueron tomados.
+
 ### Comparación
 
-Esta se la realiza mediante la estadística inferencial, la cual comprende las pruebas de estimación, puntual o por intervalos de confianza, y las pruebas de hipótesis, paramétricas  y las no paramétricas; logrando hacer deducciones, es decir, inferir propiedades, conclusiones y tendencias, a partir de nuestros datos
+Esta se la realiza mediante la estadística inferencial, la cual comprende las pruebas de estimación, puntual o por intervalos de confianza, y las pruebas de hipótesis, paramétricas  y las no paramétricas; logrando hacer deducciones, es decir, inferir propiedades, conclusiones y tendencias, a partir de nuestros datos. 
+
+Estas conclusiones obtenidas son validas para la totalidad de la población de interés de la cual fueron extraídos los datos

@@ -60,7 +60,9 @@ No es fácil ver un conjunto de datos, ya sea hojas de cálculo o simplemente en
 "El EDA proporciona métodos sistemáticos sencillos para organizar y preparar los datos, detectar fallos en el diseño y recogida de los mismos, tratamiento y evaluación de datos ausentes (missing), identificación de casos atípicos (outliers) y comprobación de los supuestos subyacentes en la mayor parte de las técnicas multivariantes (normalidad, linealidad, homocedasticidad)" https://ciberconta.unizar.es/leccion/aed/ead.pdf
 
 Para realizar un correcto EDA tomamos en cuenta 2 etapas:
-* Medición y Descripción
+### Medición y Descripción
+
 Esta se la realiza mediante la estadística descriptiva, obteniendo de nuestros datos valores como media, mediana, máximos, mínimos, frecuencia, desviación estándar, entre otros. Los cuales proveerán nociones que describen el comportamiento de cada variable.
-* Comparación
+### Comparación
+
 Esta se la realiza mediante la estadística inferencial, la cual comprende las pruebas de estimación, puntual o por intervalos de confianza, y las pruebas de hipótesis, paramétricas  y las no paramétricas; logrando hacer deducciones, es decir, inferir propiedades, conclusiones y tendencias, a partir de nuestros datos

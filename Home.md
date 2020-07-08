@@ -1,14 +1,18 @@
+<div align="center">
+  <img width="600" height="200" src="https://github.com/Shomira/Proyecto-PAvanzada/blob/master/img/logoUTPL.png?raw=true">
 
 # Universidad Técnica Particular de Loja
-![](https://github.com/Shomira/Proyecto-PAvanzada/blob/master/img/logoUTPL.png?raw=true)
+
+
 ### INGENIERÍA EN CIENCIAS DE LA COMPUTACIÓN
 ### Programación Avanzada
 ### Integrantes:
-- **Leonardo Aguilar**
+ **Leonardo Aguilar**
 
-- **Shomira Rosales**
+ **Shomira Rosales**
 ### Docente:
-- **Ing. Jorge Lopez**
+ **Ing. Jorge Lopez**
 ### Ciclo:
-* **4**
+ **4**
+
 ### Abril / Agosto 2020

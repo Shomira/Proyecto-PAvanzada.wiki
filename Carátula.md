@@ -15,4 +15,4 @@
 ### Ciclo:
  **4**
 
-### Abril / Agosto 2020
+### Abril - Agosto 2020

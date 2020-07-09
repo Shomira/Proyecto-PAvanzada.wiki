@@ -1,4 +1,9 @@
-# CATALYST OPTIMIZER  
+
+<h1 align= "center"> CATALYST OPTIMIZER</h1>
+<div align="center">
+    <img width="600" height="200" src="https://github.com/Shomira/Proyecto-PAvanzada/blob/master/img/opCatalyst.png?raw=true">
+</div>
+ 
 Catalyst tiene una biblioteca  para representar arboles y aplicar reglas para manipularlos.
 El optimizador Catalyst que aprovecha las características avanzadas del lenguaje de programación Scala con la finalidad de construir un optimizador de consultas y mejorar su rendimiento.  
 Catalyst en Spark SQL ha creado bibliotecas  de nodo para  tipos de datos, operadores lógicos y físicos, además de bibliotecas específicas para procesar consultas relacionales que se rigen en un plan  de ejecución basado en cuatro etapas: 

@@ -21,6 +21,7 @@ Teniendo una sola finalidad en común, extraer información de valor de los dato
 - Falta de orden, texto no estructurado  
 - Tienen una alta influencia en cuanto a el análisis para la recopilación de datos
 
+
 El tamaño utilizado para determinar si un conjunto de datos determinado se considera Big Data no está firmemente definido y sigue cambiando con el tiempo, actualmente se los considera a conjuntos de datos que van desde 30-50 Terabytes a varios Petabytes.
 
 Lo que hace que Big Data sea tan útil es el hecho de que proporciona respuestas a muchas preguntas o es considerado un punto de referencia. Con una cantidad tan grande de información, los datos pueden ser moldeados o probados de cualquier manera que se considere adecuada. Al hacerlo, las organizaciones son capaces de identificar los problemas y oportunidades que de otra forma no hubieran sido siquiera concebibles. Eso, a su vez, conduce a movimientos de negocios más inteligentes, operaciones más eficientes, mayores ganancias y clientes más felices.

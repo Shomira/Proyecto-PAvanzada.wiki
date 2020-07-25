@@ -37,3 +37,20 @@ val data = spark
     .option("header","true")
     .csv("/FileStore/tables/Datos_ENEMDU_PEA_v2.csv")
 ```
+### Definición de Data Frames de interés
+Al tener una cantidad de datos considerablemente grande, procederemos a extraer varios Fata Frame que contengan solo porciones de los datos que son de interés para este análisis, con el fin de optimizar los procesos al trabajar con una menor densidad de datos.
+
+Para extraerlos haremos uso de algunos métodos básicos, que veremos frecuentemente en la mayoría de consultas del análisis. Mediante el método "select()", el cual, como su nombre lo indica, nos permite seleccionar columnas especificas de nuestro Frame, descartando así las demás. También usaremos el método "where()", que sirve para filtrar aquellos datos de una columna determinada que cumplan una condición establecida.
+
+En este análisis crearemos 5 Data Frames, que corresponderán a datos específicos de las etnias Mestizo, Indígena, Montubio, Blanco y una que contendrá los datos de las 4 etnias juntas.
+
+Primero, respecto a la etnia Mestizo, aplicaremos a nuestro "data" el método "select()", enviándole como parámetros las columnas: "etnia", "grupo_ocupacion", "nivel_de_instruccion", "ingreso_laboral", "rama_actividad", "sectorizacion","genero" y "anio". Seguido utilizaremos el método "where()", y filtraremos según la condición de que la fila tenga como "etnia" a la Mestiza; en este filtro de debe anteponer "$" el cual convierte a nuestro dato de etnia en un objeto, permitiendo que sea comparado mediante operadores lógicos (el operador lógico de igualdad en Spark es un triple igual "==="). 
+```scala
+val dataInd = data.select("etnia", "grupo_ocupacion", "nivel_de_instruccion", "ingreso_laboral", "rama_actividad", "sectorizacion","genero" ,"anio" ).where($"etnia" === "1 - Indígena")
+val dataMon = data.select("etnia", "grupo_ocupacion", "nivel_de_instruccion", "ingreso_laboral", "rama_actividad", "sectorizacion","genero","anio").where($"etnia" === "5 - Montubio")
+val dataMes = data.select("etnia", "grupo_ocupacion", "nivel_de_instruccion", "ingreso_laboral", "rama_actividad", "sectorizacion","genero","anio").where($"etnia" === "6 - Mestizo")
+val dataBla = data.select("etnia", "grupo_ocupacion", "nivel_de_instruccion", "ingreso_laboral", "rama_actividad", "sectorizacion","genero","anio").where($"etnia" === "6 - Mestizo")
+
+val data3Etnias = data.select("etnia", "grupo_ocupacion", "nivel_de_instruccion", "ingreso_laboral", "rama_actividad", "sectorizacion","genero" ,"anio", "edad" ).where($"etnia" === "1 - Indígena" || $"etnia" === "5 - Montubio" || $"etnia" === "6 - Mestizo") 
+```
+

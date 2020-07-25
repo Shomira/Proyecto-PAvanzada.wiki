@@ -28,7 +28,9 @@ val myDataSchem = StructType(
 );
 ```
 ### Carga de datos 
-Empezaremos definiendo un valor ("data") en el que se almacenara el Data Frame con todos los datos. Para esto haremos uso de algunos métodos propios de Spark. Primero usamos el comando "spark.read" que nos permitirá leer el archivo que deseamos cargar; luego estableceremos las configuraciones de lectura mediante el método "option()", en el cual pondremos como parámetro dichas configuraciones, como el delimitador que posee nuestro archivo y la restricción de que posee encabezado (esto para que no cargue la primera fila como elemento de nuestro Frame); por ultimo, usamos el método "csv()", pues es el tipo de archivo que utilizamos, y le mandamos como parámetro la dirección en DataBriks en la que se encuentra.
+Empezaremos definiendo un valor ("data") en el que se almacenara el Data Frame con todos los datos. Para esto haremos uso de algunos métodos propios de Spark. 
+
+Primero usamos el comando "spark.read" que nos permitirá leer el archivo que deseamos cargar; luego estableceremos las configuraciones de lectura mediante el método "option()", en el cual pondremos como parámetro dichas configuraciones, como el delimitador que posee nuestro archivo y la restricción de que posee encabezado (esto para que no cargue la primera fila como elemento de nuestro Frame); por ultimo, usamos el método "csv()", pues es el tipo de archivo que utilizamos, y le mandamos como parámetro la dirección en DataBriks en la que se encuentra.
 ```scala
 val data = spark
     .read

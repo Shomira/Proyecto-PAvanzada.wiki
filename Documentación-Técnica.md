@@ -46,13 +46,9 @@ Para extraerlos haremos uso de algunos métodos básicos, que veremos frecuentem
 
 En este análisis crearemos 5 Data Frames, que corresponderán a datos específicos de las etnias Mestizo, Indígena, Montubio, Blanco y una que contendrá los datos de las 4 etnias juntas.
 
-Primero, respecto a la etnia Mestizo, aplicaremos a nuestro "data" el método "select()", enviándole como parámetros las columnas: "etnia", "grupo_ocupacion", "nivel_de_instruccion", "ingreso_laboral", "rama_actividad", "sectorizacion","genero" y "anio". Seguido utilizaremos el método "where()", y filtraremos según la condición de que la fila tenga como "etnia" a la Mestiza; en este filtro de debe anteponer "$" el cual convierte a nuestro dato de etnia en un objeto, permitiendo que sea comparado mediante operadores lógicos (el operador lógico de igualdad en Spark es un triple igual "==="). 
+Primero, respecto a la etnia Mestizo, aplicaremos a nuestro "data" el método "select()", enviándole como parámetros las columnas: "etnia", "grupo_ocupacion", "nivel_de_instruccion", "ingreso_laboral", "rama_actividad", "sectorizacion","genero" y "anio". Seguido utilizaremos el método "where()", y filtraremos según la condición de que la fila tenga como "etnia" a la Mestiza; en este filtro de debe anteponer "$" a la columna que se desea comparar, el cual convierte a nuestro dato de etnia en un objeto, permitiendo que sea comparado mediante operadores lógicos (el operador lógico de igualdad en Spark es un triple igual "==="; y el "or" lógico es ||).
+Crearemos un valor para cada Frame que deseamos crear, con los datos de las etnias de interes, que para el ultimo será 
 ```scala
-val dataInd = data.select("etnia", "grupo_ocupacion", "nivel_de_instruccion", "ingreso_laboral", "rama_actividad", "sectorizacion","genero" ,"anio" ).where($"etnia" === "1 - Indígena")
-val dataMon = data.select("etnia", "grupo_ocupacion", "nivel_de_instruccion", "ingreso_laboral", "rama_actividad", "sectorizacion","genero","anio").where($"etnia" === "5 - Montubio")
-val dataMes = data.select("etnia", "grupo_ocupacion", "nivel_de_instruccion", "ingreso_laboral", "rama_actividad", "sectorizacion","genero","anio").where($"etnia" === "6 - Mestizo")
-val dataBla = data.select("etnia", "grupo_ocupacion", "nivel_de_instruccion", "ingreso_laboral", "rama_actividad", "sectorizacion","genero","anio").where($"etnia" === "6 - Mestizo")
-
-val data3Etnias = data.select("etnia", "grupo_ocupacion", "nivel_de_instruccion", "ingreso_laboral", "rama_actividad", "sectorizacion","genero" ,"anio", "edad" ).where($"etnia" === "1 - Indígena" || $"etnia" === "5 - Montubio" || $"etnia" === "6 - Mestizo") 
+val data3Etnias = data.select("etnia", "grupo_ocupacion", "nivel_de_instruccion", "ingreso_laboral", "rama_actividad", "sectorizacion","genero" ,"anio", "edad" ).where($"etnia" === "1 - Indígena" || $"etnia" === "5 - Montubio" || $"etnia" === "6 - Mestizo" || $"etnia" === "7 - Blanco") 
 ```
-
+### 

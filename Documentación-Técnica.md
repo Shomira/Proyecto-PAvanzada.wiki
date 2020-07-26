@@ -2,7 +2,7 @@ A continuación se explicará a detalle cada uno de los bloques de código utili
 ### Esquema de definición de datos 
 Para la construcción de nuestro DataFrame, es necesario crear su estructura, para asegurar la consistencia de los datos que cargaremos con el tipo de dato que esperamos para trabajar, y de esta forma detectar inconsistencias desde el inicio.
 
-Para esto definiremos un valor llamado "myDataSchem", en el cual almacenaremos nuestro esquema; a  este lo definiremos mediante una clase llamada "StructType", que nos permite construir una estructura deseada; a esta le asignaremos como parámetro un objeto de tipo "Array" que contendrá campos "StructField" con el nombre que le asignaremos a cada columna de nuestros dataset (permitiendonos luego acceder a este dato mediante su nombre) y el tipo de dato que éste deberá contener. Para una mejor comprensión, se lo puede comparar con el objeto "Case Class" de Scala
+Para esto definiremos un valor llamado ```myDataSchem```, en el cual almacenaremos nuestro esquema; a  este lo definiremos mediante una clase llamada ```StructType```, que nos permite construir una estructura deseada; a esta le asignaremos como parámetro un objeto de tipo ```Array``` que contendrá campos ```StructField()``` con el nombre que le asignaremos a cada columna de nuestros dataset (permitiendonos luego acceder a este dato mediante su nombre) y el tipo de dato que éste deberá contener. Para una mejor comprensión, se lo puede comparar con el objeto ```Case Class``` de Scala
 
 ```scala
 val myDataSchem = StructType(
@@ -30,7 +30,7 @@ val myDataSchem = StructType(
 ### Carga de datos 
 Empezaremos definiendo un valor ("data") en el que se almacenara el DataFrame con todos los datos. Para esto haremos uso de algunos métodos propios de Spark. 
 
-Primero usamos el comando "spark.read" que nos permitirá leer el archivo que deseamos cargar; luego estableceremos las configuraciones de lectura mediante el método "option()", en el cual pondremos como parámetro dichas configuraciones, como el delimitador que posee nuestro archivo y la restricción de que posee encabezado (esto para que no cargue la primera fila como elemento de nuestro DataFrame); por ultimo, usamos el método "csv()", pues es el tipo de archivo que utilizamos, y le mandamos como parámetro la dirección en DataBriks en la que se encuentra.
+Primero usamos el comando ```spark.read``` que nos permitirá leer el archivo que deseamos cargar; luego estableceremos las configuraciones de lectura mediante el método ```option()```, en el cual pondremos como parámetro dichas configuraciones, como el delimitador que posee nuestro archivo y la restricción de que posee encabezado (esto para que no cargue la primera fila como elemento de nuestro DataFrame); por ultimo, usamos el método ```csv()```, pues es el tipo de archivo que utilizamos, y le mandamos como parámetro la dirección en DataBriks en la que se encuentra.
 ```scala
 val data = spark
     .read
@@ -42,28 +42,28 @@ val data = spark
 ### Frecuencia de los datos según la Etnia
 Ahora que tenemos nuestro DataFrame con todos los datos, empezamos a realizar un análisis respecto a nuestra columna de interés, las etnias, calculando cuantas etnias existen en nuestros datos, y cual es la frecuencia con la que se presentan. 
 
-Para esto nosotros haremos uso de métodos como el "groupBy()" y el "sort()"
+Para esto nosotros haremos uso de métodos como el ```groupBy()``` y el ```sort()```
 
-El primero de estos nos sirve, como su nombre lo indica, para agrupar filas según cada valor diferente de una columna que se le asignará como parámetro. Tener esta nueva estructura nos permite realizar algunas acciones un poco más interesantes como son las funciones de agregación. En nuestro caso, para obtener el análisis deseado haremos uso de la función "count", la cual nos permitirá contar cuantas filas se agruparon en cada etnia.
+El primero de estos nos sirve, como su nombre lo indica, para agrupar filas según cada valor diferente de una columna que se le asignará como parámetro. Tener esta nueva estructura nos permite realizar algunas acciones un poco más interesantes como son las funciones de agregación. En nuestro caso, para obtener el análisis deseado haremos uso de la función ```count```, la cual nos permitirá contar cuantas filas se agruparon en cada etnia.
 Ahora, la estructura que nos generan estas sentencias son un nuevo DataFrame que tendrá 2 columnas: la columna por la que agrupamos y una generada a través de la función de agregación, que tendrá el mismo nombre de la función.
 
-El segundo método, nos ordena las filas de un DataFrame según la columna que le demos como parámetro de manera ascendente. Ademas se puede usar dentro del método, otro llamado "desc()" que nos permitirá ordenar los datos de manera descendente.
+El segundo método, nos ordena las filas de un DataFrame según la columna que le demos como parámetro de manera ascendente. Ademas se puede usar dentro del método, otro llamado ```desc()``` que nos permitirá ordenar los datos de manera descendente.
 
-Para realizar nuestro análisis deseado usaremos el método "groupBy()" enviándole como parámetro la columna etnia, usaremos la función "count" para contabilizar las agrupaciones, y ordenaremos nuestro resultado de manera descendente usando "sort(desc())" según nuestra columna count 
+Para realizar nuestro análisis deseado usaremos el método ```groupBy()``` enviándole como parámetro la columna etnia, usaremos la función ```count``` para contabilizar las agrupaciones, y ordenaremos nuestro resultado de manera descendente usando ```sort(desc())``` según nuestra columna ***count*** 
 
-Ahora que tenemos nuestros datos ordenados según las frecuencias de las etnias de manera descendente procedemos a realizar una visualización.Para esto haremos uso de la función "display()", que permite visualizar un DataFrame tanto en formato de tablas como mediante gráficas estadísticas. Aquí enviaremos como parámetro el código descrito anteriormente dado que nos lanza un DataFrame.
+Ahora que tenemos nuestros datos ordenados según las frecuencias de las etnias de manera descendente procedemos a realizar una visualización.Para esto haremos uso de la función ```display()```, que permite visualizar un DataFrame tanto en formato de tablas como mediante gráficas estadísticas. Aquí enviaremos como parámetro el código descrito anteriormente dado que nos lanza un DataFrame.
 ```scala
 display(data.groupBy("etnia").count.sort(desc("count")))
 ```
 ### Definición de DataFrames de interés
 Al tener una cantidad de datos considerablemente grande, procederemos a extraer varios DataFrame que contengan solo porciones de los datos que son de interés para este análisis, con el fin de optimizar los procesos al trabajar con una menor densidad de datos.
 
-Para extraerlos haremos uso de algunos métodos básicos, que veremos frecuentemente en la mayoría de consultas del análisis. Mediante el método "select()", el cual, como su nombre lo indica, nos permite seleccionar columnas especificas de nuestro DataFrame, descartando así las demás; y el método "where()", que sirve para filtrar aquellos datos de una columna determinada que cumplan una condición establecida.
+Para extraerlos haremos uso de algunos métodos básicos, que veremos frecuentemente en la mayoría de consultas del análisis. Mediante el método ```select()```, el cual, como su nombre lo indica, nos permite seleccionar columnas especificas de nuestro DataFrame, descartando así las demás; y el método ```where()```, que sirve para filtrar aquellos datos de una columna determinada que cumplan una condición establecida.
 
 En este análisis crearemos 5 DataFrames, que corresponderán a datos específicos de las etnias Mestizo, Indígena, Montubio, Blanco y una que contendrá los datos de las 4 etnias juntas.
 
-Primero, respecto a la etnia Mestizo, aplicaremos a nuestro "data" el método "select()", enviándole como parámetros las columnas: "etnia", "grupo_ocupacion", "nivel_de_instruccion", "ingreso_laboral", "rama_actividad", "sectorizacion","genero" y "anio". Seguido utilizaremos el método "where()", y filtraremos según la condición de que la fila tenga como "etnia" a la Mestiza; en este filtro de debe anteponer "$" a la columna que se desea comparar, el cual convierte a nuestro dato de etnia en un objeto, permitiendo que sea comparado mediante operadores lógicos (el operador lógico de igualdad en Spark es un triple igual "==="; y el "or" lógico es ||).
-Crearemos un valor para cada DataFrame que deseamos crear, con los datos de las etnias de interes, que para el ultimo será 
+Primero, respecto a la etnia Mestizo, aplicaremos a nuestro "data" el método ```select()```, enviándole como parámetros las columnas: "etnia", "grupo_ocupacion", "nivel_de_instruccion", "ingreso_laboral", "rama_actividad", "sectorizacion","genero" y "anio". Seguido utilizaremos el método ```where()```, y filtraremos según la condición de que la fila tenga como "etnia" a la Mestiza; en este filtro de debe anteponer ```$``` a la columna que se desea comparar, el cual convierte a nuestro dato de etnia en un objeto, permitiendo que sea comparado mediante operadores lógicos (el operador lógico de igualdad en Spark es un triple igual ```===```; y el ***o*** lógico es ```||```).
+Crearemos un valor para cada DataFrame que deseamos crear, con los datos de las etnias de interés, que para el ultimo será 
 ```scala
 val dataInd = data.select("etnia", "grupo_ocupacion", "nivel_de_instruccion", "ingreso_laboral", "rama_actividad", "sectorizacion","genero" ,"anio" ).where($"etnia" === "1 - Indígena")
 val dataMon = data.select("etnia", "grupo_ocupacion", "nivel_de_instruccion", "ingreso_laboral", "rama_actividad", "sectorizacion","genero","anio").where($"etnia" === "5 - Montubio")
@@ -73,30 +73,54 @@ val dataBla = data.select("etnia", "grupo_ocupacion", "nivel_de_instruccion", "i
 val data3Etnias = data.select("etnia", "grupo_ocupacion", "nivel_de_instruccion", "ingreso_laboral", "rama_actividad", "sectorizacion","genero" ,"anio", "edad" ).where($"etnia" === "1 - Indígena" || $"etnia" === "5 - Montubio" || $"etnia" === "6 - Mestizo" || $"etnia" === "7 - Blanco") 
 ```
 ### Salarios máximos de cada etnia (Global)
-Para esta consulta y aprovechando los DataFrame creados anteriormente, haremos uso de "data3Etnias" y aplicaremos un "groupBy()" según la columna etnia como lo hicimos en una consulta anterior. A continuación aplicaremos otra función de agregación, "max()" que sirve para sacar el dato máximo de un conjunto de filas y le mandaremos como párametro el ingreso_laboral. Esta función la aplicaremos dentro de un método llamado "agg()", el cual nos permite añadir una columna según las sentencias ubicadas como parámetros; usamos este método para definir un alias, es decir un nuevo titulo para la columna agregada, esto se lo hace por medio de un "as" seguido del nombre que le queremos poner a nuestra columna entre comillas.
+Para esta consulta y aprovechando los DataFrame creados anteriormente, haremos uso de ***data3Etnias*** y aplicaremos un ```groupBy()``` según la columna etnia como lo hicimos en una consulta anterior. A continuación aplicaremos otra función de agregación, ```max()``` que sirve para sacar el dato máximo de un conjunto de filas y le mandaremos como parámetro el ingreso_laboral. Esta función la aplicaremos dentro de un método llamado ```agg()```, el cual nos permite añadir una columna según las sentencias ubicadas como parámetros; usamos este método para definir un alias, es decir un nuevo titulo para la columna agregada, esto se lo hace por medio de un "as" seguido del nombre que le queremos poner a nuestra columna entre comillas.
 
-Por ultimo usamos un "sort()" para ordenar los resultados de manera ascendente según la etnia
+Por ultimo usamos un ```sort()``` para ordenar los resultados de manera ascendente según la etnia
 
-Todo éste código lo ubicamos dentro de un "display()" para obtener una mejor visualización 
+Todo éste código lo ubicamos dentro de un ```display()``` para obtener una mejor visualización 
 ```scala
 display(data3Etnias.groupBy("etnia").agg(max("ingreso_laboral")as "Ingreso Laboral Maximo").sort("etnia"))
 ```
 ### Salarios mínimos de cada etnia (Global)
-Se procede de la misma forma que en la consulta anterior, con la diferencia que la función de agregación usada será "min()" y el nuevo alias a la columna agregada será diferente
+Se procede de la misma forma que en la consulta anterior, con la diferencia que la función de agregación usada será ```min()``` y el nuevo alias a la columna agregada será diferente
 ```scala
 display(data3Etnias.groupBy("etnia").agg(min("ingreso_laboral")as "Ingreso Laboral Minimo").orderBy("etnia"))
 ```
 ### Salarios máximos de cada etnia (Por año)
 Para realizar esta consulta necesitaremos un nuevo concepto que es **pivote**, esto es una agregación donde una o más columnas de agrupación tienen sus valores distintos transpuestos en columnas individuales.
 
-Este concepto se lo puede aplicar por medio de la función "pivot()", y en nuestro caso le enviaremos como parámetros la columna etnia. Esto nos resultará en nuevas columnas con cada uno de los valores distintos de las etnias que existen en nuestro DataFrame, y su respectiva agrupación según esas nuevas columnas.
+Este concepto se lo puede aplicar por medio de la función ```pivot()```, y en nuestro caso le enviaremos como parámetros la columna etnia. Esto nos resultará en nuevas columnas con cada uno de los valores distintos de las etnias que existen en nuestro DataFrame, y su respectiva agrupación según esas nuevas columnas.
 
-Ahora, nuestra consulta empezará agrupando cada uno de los años mediante un "groupBy()" a nuestro DataFrame "data3Etnias", y luego aplicaremos la función pivote según cada etnia; ahora, como ya no necesitamos agregar una nueva columna para obtener el valor maximo del salario (lo calcularemos en cada una de las columnas pivote) lo que haremos será simplemente aplicar la funcion de agregacion "max()" sin la funcion "agg()"; por ultimo aplicaremos un sort según los años y todo esto lo visualizaremos en un "display()"
+Ahora, nuestra consulta empezará agrupando cada uno de los años mediante un ```groupBy()``` a nuestro DataFrame ***data3Etnias***, y luego aplicaremos la función pivote según cada etnia; ahora, como ya no necesitamos agregar una nueva columna para obtener el valor máximo del salario (lo calcularemos en cada una de las columnas pivote) lo que haremos será simplemente aplicar la función de agregación ```max()``` sin la función ```agg()```, y enviándole como parámetro el ingreso_laboral; por ultimo aplicaremos un ```sort()``` según los años y todo esto lo visualizaremos en un ```display()```.
 ```scala
 display(data3Etnias.groupBy("anio").pivot("etnia").max("ingreso_laboral").orderBy("anio"))
 ```
 ### Salarios mínimos de cada etnia (Por años)
-Realizaremos las mismas sentencias que en la consulta anterior, con la única diferencia de que la función de agregación a usar será "min()" 
+Realizaremos las mismas sentencias que en la consulta anterior, con la única diferencia de que la función de agregación a usar será ```min()``` 
 ```scala
 display(data3Etnias.groupBy("anio").pivot("etnia").min("ingreso_laboral").orderBy("anio"))
 ```
+### Salario promedio de cada etnia (Global)
+De igual forma que en las consultas anteriores, usaremos ***data3Etnias*** para realizar esta consulta. Empezaremos aplicándole un ```groupBy()``` según las etnias. Seguido aplicaremos un ```agg()``` para agregar una columna adicional; dentro de este le aplicaremos una nueva función llamada ```round()```, que nos servirá para redondear un decimal a su entero mas próximo, y dentro de esta usaremos la función de agregación ```avg()```, enviándole como parámetro el ingreso_laboral, lo que nos devolverá el promedio del ingreso_laboral de cada fila en los grupos generados; finalmente dentro de nuestro ```agg()``` le aplicaremos un as y le pondremos un titulo mas descriptivo a la columna generada.
+
+Luego aplicaremos un ```sort()``` según las etnias para ordenar nuestros resultados
+
+Todas estas sentencias se las colocará dentro de un ```display()``` como función de visualización.
+```scala
+display(data3Etnias.groupBy("etnia").agg(round(avg("ingreso_laboral"))as "Ingreso Laboral Promedio").orderBy("etnia"))
+```
+### Salario promedio de cada etnia (Por año)
+Usando ***data3Etnias** le aplicaremos un ```groupBy()``` según los años, y le aplicaremos la función ```pivot()``` según la columna etnia, luego usaremos la función ```agg()``` de la misma forma que el la consulta anterior (sacando el promedio y redondeando), pero sin darle un alias, pues cada promedio se agregará a las columnas pivote generadas. A continuación aplicamos un ```sort()``` y como parámetro los años. 
+
+Todas estas sentencias se las colocará dentro de un ```display()``` como función de visualización.
+```scala
+display(data3Etnias.groupBy("anio").pivot("etnia").agg(round(avg("ingreso_laboral"))).sort("anio"))
+```
+### Porcentaje donde Ingreso Laboral sea menor al salario básico, de acuerdo a cada Etnia
+Usando ***data3Etnias** le aplicaremos un ```groupBy()``` según la etnia; luego le aplicamos un ```pivot()```, pero esta vez le enviaremos una expresión logica, para lo cual usaremos un ```$``` adelante del nombre de la columna ingreso_laboral para poder operar y compararemos aquellos que son mayores a 400, la cual nos lanzará 3 resultados posibles que funcionaran como pivotes: true, false y null
+
+Luego aplicamos un ```sort()``` según la etnia, y todas estas sentencias se las colocará dentro de un ```display()``` como función de visualización.
+```scala
+display(data3Etnias.groupBy("etnia").pivot($"ingreso_laboral" < 400).count.sort("etnia"))
+```
+Esto nos dará una buena 

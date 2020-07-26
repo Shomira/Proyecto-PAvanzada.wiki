@@ -73,9 +73,30 @@ val dataBla = data.select("etnia", "grupo_ocupacion", "nivel_de_instruccion", "i
 val data3Etnias = data.select("etnia", "grupo_ocupacion", "nivel_de_instruccion", "ingreso_laboral", "rama_actividad", "sectorizacion","genero" ,"anio", "edad" ).where($"etnia" === "1 - Indígena" || $"etnia" === "5 - Montubio" || $"etnia" === "6 - Mestizo" || $"etnia" === "7 - Blanco") 
 ```
 ### Salarios máximos de cada etnia (Global)
-Para esta consulta y aprovechando los DataFrame creados anteriormente, haremos uso de "data3Etnias" y aplicaremos un "groupBy()" según la columna etnia como lo hicimos en una consulta anterior. A continuación aplicaremos otra función de agregación, "max()" que sirve para sacar el dato máximo de un conjunto de filas y le mandaremos como párametro el ingreso_laboral. Esta función la aplicaremos dentro de un método llamado "agg()", el cual nos permite añadir una columna según las sentencias ubicadas como parámetros; usamos este método pues permite realizar algunas otras funciones como veremos mas adelante, y además se puede definir un alias, es decir un nuevo titulo para la columna agregada, esto se lo hace por medio de un "as" seguido del nombre que le queremos poner a nuestra columna entre comillas.
+Para esta consulta y aprovechando los DataFrame creados anteriormente, haremos uso de "data3Etnias" y aplicaremos un "groupBy()" según la columna etnia como lo hicimos en una consulta anterior. A continuación aplicaremos otra función de agregación, "max()" que sirve para sacar el dato máximo de un conjunto de filas y le mandaremos como párametro el ingreso_laboral. Esta función la aplicaremos dentro de un método llamado "agg()", el cual nos permite añadir una columna según las sentencias ubicadas como parámetros; usamos este método para definir un alias, es decir un nuevo titulo para la columna agregada, esto se lo hace por medio de un "as" seguido del nombre que le queremos poner a nuestra columna entre comillas.
 
 Por ultimo usamos un "sort()" para ordenar los resultados de manera ascendente según la etnia
+
+Todo éste código lo ubicamos dentro de un "display()" para obtener una mejor visualización 
 ```scala
 display(data3Etnias.groupBy("etnia").agg(max("ingreso_laboral")as "Ingreso Laboral Maximo").sort("etnia"))
+```
+### Salarios mínimos de cada etnia (Global)
+Se procede de la misma forma que en la consulta anterior, con la diferencia que la función de agregación usada será "min()" y el nuevo alias a la columna agregada será diferente
+```scala
+display(data3Etnias.groupBy("etnia").agg(min("ingreso_laboral")as "Ingreso Laboral Minimo").orderBy("etnia"))
+```
+### Salarios máximos de cada etnia (Por año)
+Para realizar esta consulta necesitaremos un nuevo concepto que es **pivote**, esto es una agregación donde una o más columnas de agrupación tienen sus valores distintos transpuestos en columnas individuales.
+
+Este concepto se lo puede aplicar por medio de la función "pivot()", y en nuestro caso le enviaremos como parámetros la columna etnia. Esto nos resultará en nuevas columnas con cada uno de los valores distintos de las etnias que existen en nuestro DataFrame, y su respectiva agrupación según esas nuevas columnas.
+
+Ahora, nuestra consulta empezará agrupando cada uno de los años mediante un "groupBy()" a nuestro DataFrame "data3Etnias", y luego aplicaremos la función pivote según cada etnia; ahora, como ya no necesitamos agregar una nueva columna para obtener el valor maximo del salario (lo calcularemos en cada una de las columnas pivote) lo que haremos será simplemente aplicar la funcion de agregacion "max()" sin la funcion "agg()"; por ultimo aplicaremos un sort según los años y todo esto lo visualizaremos en un "display()"
+```scala
+display(data3Etnias.groupBy("anio").pivot("etnia").max("ingreso_laboral").orderBy("anio"))
+```
+### Salarios mínimos de cada etnia (Por años)
+Realizaremos las mismas sentencias que en la consulta anterior, con la única diferencia de que la función de agregación a usar será "min()" 
+```scala
+display(data3Etnias.groupBy("anio").pivot("etnia").min("ingreso_laboral").orderBy("anio"))
 ```

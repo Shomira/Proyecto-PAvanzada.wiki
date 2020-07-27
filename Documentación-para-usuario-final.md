@@ -1,20 +1,27 @@
-# INTRODUCCIÓN 
-Partiendo de la revisión de un  archivo que contiene información sobre el desempleo en el Ecuador, información que se encuentra disponible  en la página del [INEC]( https://www.ecuadorencifras.gob.ec/empleo-diciembre-2019/)(Instituto Nacional de Encuestas    y Censos), con el nombre Encuesta de Empleo, Desempleo y Subempleo (**ENEMDU**), la encuesta cuenta con los datos desde el año 2014 hasta el 2019.
-Dentro de los datos  de cada uno de los encuestados están :  un id(identificador único) para cada persona encuestada, año, mes, provincia, cantón, área, genero, edad, estado Civil, nivel de instrucción, etnia, ingreso laboral, condición de actividad, sectorización, grupo de ocupación, rama de actividad, factor de expansión. 
+<h1 align = "center">INTRODUCCIÓN</h1>
+Partiendo de la revisión de un  archivo que contiene información sobre el desempleo en el Ecuador, información que se encuentra disponible  en la página del <a href=" https://www.ecuadorencifras.gob.ec/empleo-diciembre-2019/">INEC</a> (Instituto Nacional de Encuestas    y Censos), con el nombre Encuesta de Empleo, Desempleo y Subempleo (<b>ENEMDU</b>), la encuesta cuenta con los datos desde el año 2014 hasta el 2019.
+Dentro de los datos  de cada uno de los encuestados están :  
+<br/>
+<strong>Un id(identificador único)</strong> para cada persona encuestada, <strong>año, mes, Provincia, Cantón, Área, Genero, Edad, Estado Civil, Nivel de Instrucción, Etnia, Ingreso Laboral, Condición de Actividad, Sectorización, Grupo de Ocupación, Rama de Actividad, Factor de Expansión.</strong>
 
-<h1 aling ="rigth">ANÁLISIS DE DESEMPLEO EN ECUADOR EN LAS ETNIAS INDÍGENAS, BLANCOS, MONTUBIOS, MESTIZOS</h1>
+<h1 align ="Center" style="color: gold;">ANÁLISIS DE DESEMPLEO EN ECUADOR EN LAS ETNIAS INDÍGENAS, BLANCOS, MONTUBIOS, MESTIZOS</h1>
 
-## FRECUENCIA DE DATOS EN LAS 4 ETNIAS PRINCIPALES
+## FRECUENCIA DE DATOS EN LAS ETNIAS  QUE PARTICIPARON EN LA ENCUESTA
 <p> 
-<img src="https://github.com/Shomira/Proyecto-PAvanzada/blob/master/img/DocumentacionUsuarioFinal/4EtniasNumero.PNG" align="left">  
+<img src="https://github.com/Shomira/Proyecto-PAvanzada/blob/master/img/DocumentacionUsuarioFinal/1.PNG" align = "center">  
 
-Para realizar un mejor análisis se eligió las cuatro  etnias que mas han participado en la encuesta como se puede observar en la gráfica y de una manera mas especifica la etnia Mestizos con **4919223**, etnia Indígena con **75499**, etnia Montubio con **23247** y la entia Blanco con **9209**
+Para realizar un mejor análisis se eligió las cuatro  etnias que mas han participado en la encuesta como se puede observar en la gráfica y de una manera mas especifica la etnia Mestizos con <b>491923</b>, etnia Indígena con <b>75499</b>, etnia Montubio con <b>23247</b> y la entia Blanco con <b>9209</b>
 </p>
+<br clear="left"> 
+ <h3>FRECUENCIA DE DATOS EN LAS 4 ETNIAS PRINCIPALES<h3>
+<img src="https://github.com/Shomira/Proyecto-PAvanzada/blob/master/img/DocumentacionUsuarioFinal/2_4EtniasNumero.PNG" align = "center">  
+</p>
+<h1 align = "center">ANÁLISIS EXPLORATORIO DE DATOS</h1>
 <br clear="left">  
 <h2>INGRESO LABORAL MÁXIMO DE CADA ETNIA (GLOBAL 2014-2019)</h2>
 <p> 
-<img src="https://github.com/Shomira/Proyecto-PAvanzada/blob/master/img/DocumentacionUsuarioFinal/EtniasSalarioMaximoGlobal.PNG" align="left">  
-La siguiente grafica representa un análisis del Ingreso laboral máximo en el <b>rango de años</b> que se realizó la encuesta teniendo la etnia <b>Mestizo</b> con el ingreso laboral más elevado de <b> 146030 </b> , la etnia <b> Blanco </b> con <b> 60000 </b>, seguido la etnia <b> Indígena</b> con <b> 44234</b> , finalmente la etnia <b> Montubio </b> con <b>15960</b> ,en estas dos últimas  la población que participo en la encuesta es más elevada en comparación con etnia Blanco aun así el ingreso laboral es más bajo .
+<img src="https://github.com/Shomira/Proyecto-PAvanzada/blob/master/img/DocumentacionUsuarioFinal/3_EtniasSalarioMaximoGlobal.PNG" align="left">  
+La siguiente grafica representa un análisis del Ingreso laboral máximo en el <b>rango de años</b> que se realizó la encuesta teniendo la etnia <b>Mestizo</b> con el ingreso laboral más elevado, seguido esta la etnia <b> Blanco </b>, como tercera y cuarta la etnia <b>INDÍGENA</b> y <b>MONTUBIO</b>, apesar que estas dos ultimas tienen mas población con respecto a la etnia <b>BLANCO</b>, aun así el ingreso laboral máximo es menor a esta.
 </p>
 <br clear="left"> 
 
@@ -26,7 +33,7 @@ Aunque la tabla no muestra datos tan relevantes es muy  importante tomar en cuen
 <br clear="left"> 
 <h2>INGRESO LABORAL MÁXIMO DE CADA ETNIA (POR AÑO )</h2>
 <p> 
-<img src="https://github.com/Shomira/Proyecto-PAvanzada/blob/master/img/DocumentacionUsuarioFinal/EtniasSalarioMaximoAnios.PNG" align="left">  
+<img src="https://github.com/Shomira/Proyecto-PAvanzada/blob/master/img/DocumentacionUsuarioFinal/5_EtniasIngresoMaximoAnios.PNG" align="left">  
 En la etnia <b>MESTIZO</b> es evidente que Su ingreso laboral  máximo se mantiene con una gran ventaja  respecto a las otras etnias en cada año igual que de manera global, aun considerando que en el año <b>2019</b> su ingreso laboral maximo fue de <b>82200</b> casi la mitad del ingreso laboral que en el año <b>2017</b>, ya que en dicho año alcanzó los <b>146030</b> como ingreso laboral máximo.  
   
 Con respecto a las otras etnias que tenían una población más baja, la etnia <b>INDÍGENA</b> en su ingreso laboral  máximo la variación fue mínima,  en los primeros 4 años no sobrepaso los <b>12260</b>, sin embargo ya para el año <b>2019</b> hubo un gran incremento triplicándose este valor hasta alcanzar los<b><u>44234</u></b>.  
@@ -36,40 +43,85 @@ La otra etnia que causa conmoción es la etnia <b>BLANCO</b> en el <b> 2015</b> 
 <br clear="left"> 
 <h2>INGRESO LABORAL PROMEDIO DE LAS ETNIAS(GLOBAL)</h2>
 <p> 
-<img src="https://github.com/Shomira/Proyecto-PAvanzada/blob/master/img/DocumentacionUsuarioFinal/EtniasSalarioPromedioGlobal.PNG" align="left">  
+<img src="https://github.com/Shomira/Proyecto-PAvanzada/blob/master/img/DocumentacionUsuarioFinal/6_EtniasIngresoPromedioGlobal.PNG" align="left">  
 El ingreso laboral promedio de cada etnia arrojó los resultados de que las etnia <b>BLANCO</b> y <b>MESTIZO</b> son las etnias con un ingreso laboral promedio más alto la primera con una cantidad de <b>634</b> y la segunda con <b>517</b>, la etnia <b>MONTUBIO</b> y <b>INDÍGENA</b> tienen un promedio similar entre los <b>300</b> dólares.
 </p>
 <br clear="left"> 
 <h2>INGRESO LABORAL PROMEDIO DE CADA ETNIA (POR AÑO)</h2>
 <p> 
-<img src="https://github.com/Shomira/Proyecto-PAvanzada/blob/master/img/DocumentacionUsuarioFinal/EtniasSalarioPromedioAnios.PNG" align="left">  
+<img src="https://github.com/Shomira/Proyecto-PAvanzada/blob/master/img/DocumentacionUsuarioFinal/7_EtniasIngresoPromedioAnios.PNG" align="left">  
 El ingreso laboral promedio de cada etnia arrojó los resultados de que las etnia <b>BLANCO</b> y <b>MESTIZO</b> son las etnias con un ingreso laboral promedio más alto la primera con una cantidad de <b>634</b> y la segunda con <b>517</b>, la etnia <b>MONTUBIO</b> y <b>INDÍGENA</b> tienen un promedio similar entre los <b>300</b> dólares.
 </p>
 <br clear="left"> 
-<h2>PORCENTAJE DONDE INGRESO LABORAL SEA MENOR AL SALARIO BÁSICO, DE ACUERDO A CADA ETNIA (POR AÑO)</h2>
+<h2> POR CADA ETNIA,¿QUÉ PORCENTAJE TIENEN EL CAMPO INGRESO LABORAL ES NULO ?</h2>
 <p>  
-Para el análisis se ha considerado que el Ingreso laboral mínimo es $400, la gráfica muestra por cada etnia el total de personas que tienen un ingreso laboral menor al básico.  
-<img src="IMAGEN"left"> 
-Se ha obtenido los siguientes porcentajes que representan la fracción de personas que su ingreso laboral es menor que el básico, todos los porcentajes son en base a la población de cada etnia:
+En las gráficas de cada etnia muestran los resultados en porcentajes de la cantidad de personas que en el campo de ingreso laboral lo dejaron vacío, dado que es una consulta que retorna si es verdadero o falso, entonces si es <b>true</b> significa que el  campo de ingreso laboral es <b>NULO</b>(esta vacío), si es false el campo de  ingreso laboral tiene datos.
 </p>
-<div>
-<ul style= "list-style-type: square">
-  <li type = square>Etnia  <b>MONTUBIO</b>  el 59.28%  de su población</li>
-  <li type = square>Etnia  <b>INDÍGENA</b>  el  45.74 %  de su población </li>
-  <li type = square>Etnia  <b>MESTIZO</b>  el  42.37%  de su población </li>
-  <li type = square>Etnia  <b>BLANCO</b> el  42.02%  de su población </li>
-</ul>
-</div>
+<p>
+<img src="https://github.com/Shomira/Proyecto-PAvanzada/blob/master/img/DocumentacionUsuarioFinal/8_PorcentajeIngresoLaboralNULO.PNG" align = "center"> 
+ 
+En el ámbito de porcentajes destaca una vez más la etnia <b>INDIGENA</b> con un 38%, es decir cerca de la mitad de su población a dejado vació el campo de ingreso laboral. 
+
+</p>
+<h2>DE ACUERDO A CADA ETNIA, ¿QUÉ PORCENTAJE EL CAMPO INGRESO LABORAL SEA MENOR AL SALARIO BÁSICO ? </h2>
+<p>  
+Para el análisis se ha considerado que el Ingreso laboral mínimo es $400, la gráfica muestra por cada etnia el total de personas en porcentajes que tienen un ingreso laboral menor al básico.  
+</p>
+<p>
+<img src="https://github.com/Shomira/Proyecto-PAvanzada/blob/master/img/DocumentacionUsuarioFinal/9_PorcentajeIngresoMenorMINIMO.PNG" align ="center"> 
+ 
+La partición azul representa el porcentaje de nulos que se ha encontrado, la de color naranja el porcentaje de personas que su ingreso laboral es menor al básico, finalmente  la partición de color verde son las que su salario no es menor al básico.  
+Es evidente que el porcentaje tan elevado de personas que gana menos que el salario Básico, aun mas en la etnia <b>MONTUBIO</b> mas de la mitad de su población tiene un Salario menor al Básico. 
+</p>
+<h2>DISTRIBUCIÓN DE LOS GRUPOS DE OCUPACIÓN SEGÚN CADA ETNIA</h2>
+<p> 
+<img src="https://github.com/Shomira/Proyecto-PAvanzada/blob/master/img/DocumentacionUsuarioFinal/10_EtniasGrupoocupacion.PNG" align="left">  
+<br/>
+
+Como un campo dentro de la encuesta se encuentra el <b>grupo de ocupación</b> al que pertenece cada encuestado, una gráfica representan a una etnia con el porcentaje de personas que pertenecen a esos grupos y de forma muy evidente destaca el grupo de ocupación de <b>Trabajadores no calificados, ocupaciones elementales</b> y vemos a las etnias <b>INDÍGENA</b> con <b>43%</b>  y <b>MONTUBIO</b> con <b>27%</b>, las otras etnias están entre 20% y 18%, es decir la mayoría de la población pertenece a este grupo, por tanto es importante tomar en cuenta que, es un grupo que generalmente realiza tareas sencillas y rutinarias que requieren principalmente la utilización de herramientas manuales, no requiere de una formación académica o formal, muchas veces requiere es de experiencia y algunas habilidades y aptitudes.  
+<br/>
+<br/>
+Otro Grupo de ocupación que resalta con un gran porcentaje  es el de  <b>Trabajadores no calificados agropecuarios y pesqueros</b>  junto con  los trabajadores del grupo de <b>Trabajd. de los servicios y comerciantes</b>, tomando en cuenta  que el  Ecuador se considera un país Agroexportador un claro ejemplo es que depende de la agricultura de todas sus regiones para atender la demanda nacional, esto hace que las etnias pertenecientes a esta regiones comercialicen sus productos.
+<br/>
+<br/>
+Pero aun hay mas, en las gráficas  se puede evidenciar que el Ecuador es un país que la mayoría de su población se dedica a trabajos que permiten abastecerse a si mismo, obviando  la formación académica ya que el grupo de profesionales e Intelectuales esta en un porcentaje muy bajo en las etnias <b>INDÍGENA</b> con <b>3%</b> y <b>MONTUBIO</b> con <b>2%</b>, ya que el mayor porcentaje radica en el área de trabajos no calificados, sin embargo en la etnia <b>MESTIZO</b> Y <b>BLANCO</b> el porcentaje de personas que pertenecen a este grupo se triplica con relación a la etnia <b>INDÍGENA</b> Y <b>MONTUBIO</b> , aun así es un porcentaje que alcanza la mitad  respecto a los  grupos de ocupación de trabajos no calificados, operaciones elementales, pesqueros y agropecuarios,  y trabajos de los servicio y comerciantes.
+</p>
+<h2>DISTRIBUCIÓN DE LA SECTORIZACIÓN SEGÚN CADA ETNIA</h2>
+
+<p> 
+<img src="https://github.com/Shomira/Proyecto-PAvanzada/blob/master/img/DocumentacionUsuarioFinal/11_EtniasSectoricacion_Principal.PNG" align="left">  
+
+Dentro de campo <b>Sectorización</b> existe 4 sectores, la gráfica representa el número de personas de cada etnia que pertenecen a ese sector.
+<br/>
+En el <b>SECTOR INFORMAL</b> la etnia <b>MESTIZO</b> con <b>187126</b>  se encuentra tres veces por arriba de la etnia <b>INDÍGENA</b> y aun mas respecto a las otras etnias.
+<br/>
+Por cuestiones de hacer mas entendible la gráfica se ha desglosado las etnias, <b>MESTIZO</b> con <b>INDÍGENA</b>  y  <b>MONTUBIO</b> con <b>BLANCO</b>.
+ </p>
 <br clear="left"> 
-<h2>PORCENTAJE DONDE EL CAMPO INGRESO LABORAL ES NULO, DE ACUERDO A CADA ETNIA</h2>
-<p>  
-En la grafica se muestra los resultados totales de la cantidad de personas que en el campo de ingreso laboral lo dejaron vacío, los resultados de los totales es por cada etnia.
-<img src="IMAGEN"left"> 
-En el ámbito de porcentajes cabe destacar una vez más que los resultados son en base a la población de cada etnia y se ha obtenido los siguientes:
-<ul style= "list-style-type: square">
-  <li type = square>Etnia <b>INDÍGENA</b> con un 37.92% de su población total.</li>
-  <li type = square>Etnia <b>MONTUBIO</b> con un 17.97% de su población total.</li>
-  <li type = square>Etnia <b>MESTIZO</b> con un 16.29% de su población total.</li>
-  <li type = square>Etnia <b>BLANCO</b> con un 16.65% de su población total.</li>
-</ul>
+<li type = square align = "center" ><b>ETNIAS MESTIZO - INDÍGENA</b></li>
+<br/>
+<p>
+<img src="https://github.com/Shomira/Proyecto-PAvanzada/blob/master/img/DocumentacionUsuarioFinal/12_EtniasSectorizacionIndigenaMestizo.PNG" align="left"> 
+En la etnia <b>MESTIZO</b> dentro el Sector Formal constan <b>249058</b>  personas de su población, sin embargo en el <b>Sector Informal</b> se puede evidenciar que constan una cantidad cerca a la  del Sector Formal, como se menciono al inicio la población de esta etnia es de <u><b>491923</b></u>, entonces se puede deducir que existe una población de <u><b>242865</b></u> personas que <b>NO</b> consta en el sector Formal, este número representa  casi la mitad de toda la población de la etnia <b>MESTIZO</b> .
+<br/>
+En cuanto a la etnia <b>INDÍGENA</b> en el <b>Sector Informal</b> se cuadriplica con respecto a la población que pertenece al <b>Sector Formal</b>.  
 </p>
+<br clear="left"> 
+<li type = square align = "center" ><b>ETNIAS MONTUBIO- BLANCO</b></li>
+<br/>
+<p>
+<img src="https://github.com/Shomira/Proyecto-PAvanzada/blob/master/img/DocumentacionUsuarioFinal/13_EtniasSectorizacionMontubioBlanco.PNG" align="left"> 
+La etnia <b>MONTUBIO</b>  cuenta con 14156 personas en el Sector Informal que es mas que una duplicación con respecto a la población <b>MONTUBIA</b> que pertenece al sector formal.
+<br/>
+Por otra parte de acuerdo a la visualización gráfica  la etnia <b>BLANCO</b> Entre el Sector Formal e Informal existe una diferencia de <b>1262</b> personas, dado que existen dos sectores mas, entonces se podría afirmar que la mitad de la población pertenece al <b>Sector Formal</b> y la otra mitad <b>NO</b> pertenece al <b>Sector Formal</b>.
+</p>
+<br clear="left"> 
+<h2>DISTRIBUCIÓN DE LOS NIVELES DE INSTRUCCIÓN SEGÚN CADA ETNIA</h2>
+<p> 
+<img src="https://github.com/Shomira/Proyecto-PAvanzada/blob/master/img/DocumentacionUsuarioFinal/14_Etnias%20Niveles%20de%20Instruccion.PNG" align="left">  
+En el  nivel de instrucción PRIMARIA es donde se ubica más población e cada una de las 4 etnias analizadas, en la etnia MESTIZA  dado que es la etnia con más población en el nivel de instrucción PRIMARIA con 150377 supera los 146663 que  tienen  un nivel de instrucción SECUNDARIA y aun mas al SUPERIOR UNIVERSITARIO con 100134, nos da una noción del por que existen mas personas en el grupo de ocupación de trabajadores no calificados, la falta de un título académico  en muchos casos limita a las personas a exigir un trabajo estable.
+<br/>
+En  la etnia INDÍGENA la población de 29561 que tiene un nivel de instrucción PRIMARIA  es dos veces la población que tienen un nivel de instrucción SECUNDARIA y 9 veces más en cuanto al nivel SUPERIOR UNIVERSITARIO ya que en este nivel de instrucción la población INDÍGENA es de 2994.
+
+</p> 
+

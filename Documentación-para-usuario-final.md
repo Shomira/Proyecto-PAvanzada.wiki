@@ -1,13 +1,14 @@
 <h1 align = "center">INTRODUCCIÓN</h1>
+<p align = "justify">
 Partiendo de la revisión de un  archivo que contiene información sobre el desempleo en el Ecuador, información que se encuentra disponible  en la página del <a href=" https://www.ecuadorencifras.gob.ec/empleo-diciembre-2019/">INEC</a> (Instituto Nacional de Encuestas    y Censos), con el nombre Encuesta de Empleo, Desempleo y Subempleo (<b>ENEMDU</b>), la encuesta cuenta con los datos desde el año 2014 hasta el 2019.
 Dentro de los datos  de cada uno de los encuestados están :  
 <br/>
 <strong>Un id(identificador único)</strong> para cada persona encuestada, <strong>año, mes, Provincia, Cantón, Área, Genero, Edad, Estado Civil, Nivel de Instrucción, Etnia, Ingreso Laboral, Condición de Actividad, Sectorización, Grupo de Ocupación, Rama de Actividad, Factor de Expansión.</strong>
-
+</p>
 <h1 align ="Center" style="color: gold;">ANÁLISIS DE DESEMPLEO EN ECUADOR EN LAS ETNIAS INDÍGENAS, BLANCOS, MONTUBIOS, MESTIZOS</h1>
 
-## FRECUENCIA DE DATOS EN LAS ETNIAS  QUE PARTICIPARON EN LA ENCUESTA
-<p> 
+<h2>FRECUENCIA DE DATOS EN LAS ETNIAS  QUE PARTICIPARON EN LA ENCUESTA</h2>
+<p align = "justify"> 
 <img src="https://github.com/Shomira/Proyecto-PAvanzada/blob/master/img/DocumentacionUsuarioFinal/1.PNG" align = "center">  
 
 Para realizar un mejor análisis se eligió las cuatro  etnias que mas han participado en la encuesta como se puede observar en la gráfica y de una manera mas especifica la etnia Mestizos con <b>491923</b>, etnia Indígena con <b>75499</b>, etnia Montubio con <b>23247</b> y la entia Blanco con <b>9209</b>
@@ -19,20 +20,20 @@ Para realizar un mejor análisis se eligió las cuatro  etnias que mas han parti
 <h1 align = "center">ANÁLISIS EXPLORATORIO DE DATOS</h1>
 <br clear="left">  
 <h2>INGRESO LABORAL MÁXIMO DE CADA ETNIA (GLOBAL 2014-2019)</h2>
-<p> 
+<p align = "justify"> 
 <img src="https://github.com/Shomira/Proyecto-PAvanzada/blob/master/img/DocumentacionUsuarioFinal/3_EtniasSalarioMaximoGlobal.PNG" align="left">  
 La siguiente grafica representa un análisis del Ingreso laboral máximo en el <b>rango de años</b> que se realizó la encuesta teniendo la etnia <b>Mestizo</b> con el ingreso laboral más elevado, seguido esta la etnia <b> Blanco </b>, como tercera y cuarta la etnia <b>INDÍGENA</b> y <b>MONTUBIO</b>, apesar que estas dos ultimas tienen mas población con respecto a la etnia <b>BLANCO</b>, aun así el ingreso laboral máximo es menor a esta.
 </p>
 <br clear="left"> 
 
 <h2>INGRESO LABORAL MÍNIMO DE CADA ETNIA (GLOBAL 2014-2019)</h2>
-<p> 
+<p align = "justify"> 
 <img src="https://github.com/Shomira/Proyecto-PAvanzada/blob/master/img/DocumentacionUsuarioFinal/EtniasSalarioMinimoGlobal.PNG" align="left">  
 Aunque la tabla no muestra datos tan relevantes es muy  importante tomar en cuenta que hay personas que en el campo  Ingreso Laboral consta la cantidad cero. Mas adelante tomaremos en cuenta estos datos para realizar un análisis más detallado. .
 </p>
 <br clear="left"> 
 <h2>INGRESO LABORAL MÁXIMO DE CADA ETNIA (POR AÑO )</h2>
-<p> 
+<p align = "justify"> 
 <img src="https://github.com/Shomira/Proyecto-PAvanzada/blob/master/img/DocumentacionUsuarioFinal/5_EtniasIngresoMaximoAnios.PNG" align="left">  
 En la etnia <b>MESTIZO</b> es evidente que Su ingreso laboral  máximo se mantiene con una gran ventaja  respecto a las otras etnias en cada año igual que de manera global, aun considerando que en el año <b>2019</b> su ingreso laboral maximo fue de <b>82200</b> casi la mitad del ingreso laboral que en el año <b>2017</b>, ya que en dicho año alcanzó los <b>146030</b> como ingreso laboral máximo.  
   

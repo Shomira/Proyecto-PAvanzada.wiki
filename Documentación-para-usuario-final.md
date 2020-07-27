@@ -42,19 +42,19 @@ La otra etnia que causa conmoción es la etnia <b>BLANCO</b> en el <b> 2015</b> 
 </p>
 <br clear="left"> 
 <h2>INGRESO LABORAL PROMEDIO DE LAS ETNIAS(GLOBAL)</h2>
-<p> 
+<p align = "justify"> 
 <img src="https://github.com/Shomira/Proyecto-PAvanzada/blob/master/img/DocumentacionUsuarioFinal/6_EtniasIngresoPromedioGlobal.PNG" align="left">  
 El ingreso laboral promedio de cada etnia arrojó los resultados de que las etnia <b>BLANCO</b> y <b>MESTIZO</b> son las etnias con un ingreso laboral promedio más alto la primera con una cantidad de <b>634</b> y la segunda con <b>517</b>, la etnia <b>MONTUBIO</b> y <b>INDÍGENA</b> tienen un promedio similar entre los <b>300</b> dólares.
 </p>
 <br clear="left"> 
 <h2>INGRESO LABORAL PROMEDIO DE CADA ETNIA (POR AÑO)</h2>
-<p> 
+<p align = "justify"> 
 <img src="https://github.com/Shomira/Proyecto-PAvanzada/blob/master/img/DocumentacionUsuarioFinal/7_EtniasIngresoPromedioAnios.PNG" align="left">  
 El ingreso laboral promedio de cada etnia arrojó los resultados de que las etnia <b>BLANCO</b> y <b>MESTIZO</b> son las etnias con un ingreso laboral promedio más alto la primera con una cantidad de <b>634</b> y la segunda con <b>517</b>, la etnia <b>MONTUBIO</b> y <b>INDÍGENA</b> tienen un promedio similar entre los <b>300</b> dólares.
 </p>
 <br clear="left"> 
 <h2> POR CADA ETNIA,¿QUÉ PORCENTAJE TIENEN EL CAMPO INGRESO LABORAL ES NULO ?</h2>
-<p>  
+<p align = "justify">  
 En las gráficas de cada etnia muestran los resultados en porcentajes de la cantidad de personas que en el campo de ingreso laboral lo dejaron vacío, dado que es una consulta que retorna si es verdadero o falso, entonces si es <b>true</b> significa que el  campo de ingreso laboral es <b>NULO</b>(esta vacío), si es false el campo de  ingreso laboral tiene datos.
 </p>
 <p>
@@ -64,10 +64,10 @@ En el ámbito de porcentajes destaca una vez más la etnia <b>INDIGENA</b> con u
 
 </p>
 <h2>DE ACUERDO A CADA ETNIA, ¿QUÉ PORCENTAJE EL CAMPO INGRESO LABORAL SEA MENOR AL SALARIO BÁSICO ? </h2>
-<p>  
+<p align = "justify">  
 Para el análisis se ha considerado que el Ingreso laboral mínimo es $400, la gráfica muestra por cada etnia el total de personas en porcentajes que tienen un ingreso laboral menor al básico.  
 </p>
-<p>
+<p align = "justify">
 <img src="https://github.com/Shomira/Proyecto-PAvanzada/blob/master/img/DocumentacionUsuarioFinal/9_PorcentajeIngresoMenorMINIMO.PNG" align ="center"> 
  
 La partición azul representa el porcentaje de nulos que se ha encontrado, la de color naranja el porcentaje de personas que su ingreso laboral es menor al básico, finalmente  la partición de color verde son las que su salario no es menor al básico.  
@@ -77,19 +77,20 @@ Es evidente que el porcentaje tan elevado de personas que gana menos que el sala
 <p align = "justify"> 
 <img src="https://github.com/Shomira/Proyecto-PAvanzada/blob/master/img/DocumentacionUsuarioFinal/10_EtniasGrupoocupacion.PNG" align="left">  
 <br/>
-
 Como un campo dentro de la encuesta se encuentra el <b>grupo de ocupación</b> al que pertenece cada encuestado, una gráfica representan a una etnia con el porcentaje de personas que pertenecen a esos grupos y de forma muy evidente destaca el grupo de ocupación de <b>Trabajadores no calificados, ocupaciones elementales</b> y vemos a las etnias <b>INDÍGENA</b> con <b>43%</b>  y <b>MONTUBIO</b> con <b>27%</b>, las otras etnias están entre 20% y 18%, es decir la mayoría de la población pertenece a este grupo, por tanto es importante tomar en cuenta que, es un grupo que generalmente realiza tareas sencillas y rutinarias que requieren principalmente la utilización de herramientas manuales, no requiere de una formación académica o formal, muchas veces requiere es de experiencia y algunas habilidades y aptitudes.  
 <br/>
-<br/>
+<p align = "justify">
 Otro Grupo de ocupación que resalta con un gran porcentaje  es el de  <b>Trabajadores no calificados agropecuarios y pesqueros</b>  junto con  los trabajadores del grupo de <b>Trabajd. de los servicios y comerciantes</b>, tomando en cuenta  que el  Ecuador se considera un país Agroexportador un claro ejemplo es que depende de la agricultura de todas sus regiones para atender la demanda nacional, esto hace que las etnias pertenecientes a esta regiones comercialicen sus productos.
-<br/>
-<br/>
+<p/>
+
+<p align = "justify">
 Pero aun hay mas, en las gráficas  se puede evidenciar que el Ecuador es un país que la mayoría de su población se dedica a trabajos que permiten abastecerse a si mismo, obviando  la formación académica ya que el grupo de profesionales e Intelectuales esta en un porcentaje muy bajo en las etnias <b>INDÍGENA</b> con <b>3%</b> y <b>MONTUBIO</b> con <b>2%</b>, ya que el mayor porcentaje radica en el área de trabajos no calificados, sin embargo en la etnia <b>MESTIZO</b> Y <b>BLANCO</b> el porcentaje de personas que pertenecen a este grupo se triplica con relación a la etnia <b>INDÍGENA</b> Y <b>MONTUBIO</b> , aun así es un porcentaje que alcanza la mitad  respecto a los  grupos de ocupación de trabajos no calificados, operaciones elementales, pesqueros y agropecuarios,  y trabajos de los servicio y comerciantes.
 </p>
 
 <h2>DISTRIBUCIÓN DE LA SECTORIZACIÓN SEGÚN CADA ETNIA</h2>
 <p align = "justify"> 
 <img src="https://github.com/Shomira/Proyecto-PAvanzada/blob/master/img/DocumentacionUsuarioFinal/11_EtniasSectoricacion_Principal.PNG" align="center">  
+<br/>
 Dentro de campo <b>Sectorización</b> existe 4 sectores, la gráfica representa el número de personas de cada etnia que pertenecen a ese sector.
 <br/>
 En el <b>SECTOR INFORMAL</b> la etnia <b>MESTIZO</b> con <b>187126</b>  se encuentra tres veces por arriba de la etnia <b>INDÍGENA</b> y aun mas respecto a las otras etnias.

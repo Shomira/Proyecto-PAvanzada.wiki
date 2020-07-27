@@ -128,9 +128,9 @@ Por otra parte de acuerdo a la visualización gráfica  la etnia <b>BLANCO</b> E
 <h2>DISTRIBUCIÓN DE LOS NIVELES DE INSTRUCCIÓN SEGÚN CADA ETNIA</h2>
 <p align = "justify"> 
 <img src="https://github.com/Shomira/Proyecto-PAvanzada/blob/master/img/DocumentacionUsuarioFinal/14_Etnias%20Niveles%20de%20Instruccion.PNG" align="left">  
-En el  nivel de instrucción <b>PRIMARIA</b> es donde se ubica más población e cada una de las 4 etnias analizadas, en la etnia <b>MESTIZA</b>  dado que es la etnia con más población en el nivel de instrucción <b>PRIMARIA</b> con <b>150377</b> supera los <b>146663</b> que  tienen  un nivel de instrucción <b>SECUNDARIA</b> y aun mas al <b>SUPERIOR UNIVERSITARIO</b> con <b>100134</b>, nos da una noción del por que existen mas personas en el grupo de ocupación de trabajadores no calificados, la falta de un título académico  en muchos casos limita a las personas a exigir un trabajo estable.
+En el  nivel de instrucción <b>PRIMARIA</b> es donde se ubica más población en cada una de las 4 etnias analizadas, en la etnia <b>MESTIZA</b>  dado que es la etnia con más población en el nivel de instrucción <b>PRIMARIA</b> cuenta con <b>150377</b> que supera los <b>146663</b> que  tienen  un nivel de instrucción <b>SECUNDARIA</b> y aun mas al <b>SUPERIOR UNIVERSITARIO</b> con <b>100134</b>, nos da una noción del por que existen mas personas en el grupo de ocupación de trabajadores no calificados ya que la falta de un título académico  en muchos casos limita a las personas a exigir un trabajo estable.
 <br/>
-En  la etnia <b>INDÍGENA</b> la población de <b>29561</b> que tiene un nivel de instrucción <b>PRIMARIA</b>  es dos veces la población que tienen un nivel de instrucción <b>SECUNDARIA<b> y <b>9</b> veces más en cuanto al nivel <b>SUPERIOR UNIVERSITARIO</b> ya que en este nivel de instrucción la población <b>INDÍGENA<b> es de <b>2994</b>.
+En  la etnia <b>INDÍGENA</b> la población de <b>29561</b> que tiene un nivel de instrucción <b>PRIMARIA</b>  es dos veces la población que tienen un nivel de instrucción <b>SECUNDARIA</b> y <b>9</b> veces más en cuanto al nivel <b>SUPERIOR UNIVERSITARIO</b> ya que en este nivel de instrucción la población <b>INDÍGENA<b> es de <b>2994</b>.
 
 </p> 
 

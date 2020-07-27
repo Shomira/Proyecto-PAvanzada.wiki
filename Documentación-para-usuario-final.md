@@ -107,6 +107,7 @@ Por cuestiones de hacer mas entendible la gráfica se ha desglosado las etnias, 
 <br/>
 <p align = "justify">
 <img src="https://github.com/Shomira/Proyecto-PAvanzada/blob/master/img/DocumentacionUsuarioFinal/12_EtniasSectorizacionIndigenaMestizo.PNG" align="center"> 
+<br/>
 En la etnia <b>MESTIZO</b> dentro el Sector Formal constan <b>249058</b>  personas de su población, sin embargo en el <b>Sector Informal</b> se puede evidenciar que constan una cantidad cerca a la  del Sector Formal, como se menciono al inicio la población de esta etnia es de <u><b>491923</b></u>, entonces se puede deducir que existe una población de <u><b>242865</b></u> personas que <b>NO</b> consta en el sector Formal, este número representa  casi la mitad de toda la población de la etnia <b>MESTIZO</b> .
 <br/>
 En cuanto a la etnia <b>INDÍGENA</b> en el <b>Sector Informal</b> se cuadriplica con respecto a la población que pertenece al <b>Sector Formal</b>.  

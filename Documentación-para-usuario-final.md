@@ -34,7 +34,8 @@ Aunque la tabla no muestra datos tan relevantes es muy  importante tomar en cuen
 <br clear="left"> 
 <h2>INGRESO LABORAL MÁXIMO DE CADA ETNIA (POR AÑO )</h2>
 <p align = "justify"> 
-<img src="https://github.com/Shomira/Proyecto-PAvanzada/blob/master/img/DocumentacionUsuarioFinal/5_EtniasIngresoMaximoAnios.PNG" align="left">  
+<img src="https://github.com/Shomira/Proyecto-PAvanzada/blob/master/img/DocumentacionUsuarioFinal/5_EtniasIngresoMaximoAnios.PNG" align="left"> 
+<br/> 
 En la etnia <b>MESTIZO</b> es evidente que Su ingreso laboral  máximo se mantiene con una gran ventaja  respecto a las otras etnias en cada año igual que de manera global, aun considerando que en el año <b>2019</b> su ingreso laboral maximo fue de <b>82200</b> casi la mitad del ingreso laboral que en el año <b>2017</b>, ya que en dicho año alcanzó los <b>146030</b> como ingreso laboral máximo.  
 </p>
 <p align = "justify">

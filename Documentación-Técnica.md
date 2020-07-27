@@ -62,7 +62,7 @@ Para extraerlos haremos uso de algunos métodos básicos, que veremos frecuentem
 
 En este análisis crearemos 5 DataFrames, que corresponderán a datos específicos de las etnias Mestizo, Indígena, Montubio, Blanco y una que contendrá los datos de las 4 etnias juntas.
 
-Primero, respecto a la etnia Mestizo, aplicaremos a nuestro "data" el método ```select()```, enviándole como parámetros las columnas: "etnia", "grupo_ocupacion", "nivel_de_instruccion", "ingreso_laboral", "rama_actividad", "sectorizacion","genero" y "anio". Seguido utilizaremos el método ```where()```, y filtraremos según la condición de que la fila tenga como "etnia" a la Mestiza; en este filtro de debe anteponer ```$``` a la columna que se desea comparar, el cual convierte a nuestro dato de etnia en un objeto, permitiendo que sea comparado mediante operadores lógicos (el operador lógico de igualdad en Spark es un triple igual ```===```; y el ***o*** lógico es ```||```).
+Primero, respecto a la etnia Mestizo, aplicaremos a nuestro "data" el método ```select()```, enviándole como parámetros las columnas: "etnia", "grupo_ocupacion", "nivel_de_instruccion", "ingreso_laboral", "rama_actividad", "sectorizacion","genero", "anio" y "edad". Seguido utilizaremos el método ```where()```, y filtraremos según la condición de que la fila tenga como "etnia" a la Mestiza; en este filtro de debe anteponer ```$``` a la columna que se desea comparar, el cual convierte a nuestro dato de etnia en un objeto, permitiendo que sea comparado mediante operadores lógicos (el operador lógico de igualdad en Spark es un triple igual ```===```; y el ***o*** lógico es ```||```).
 Crearemos un valor para cada DataFrame que deseamos crear, con los datos de las etnias de interés, que para el ultimo será 
 ```scala
 val dataInd = data.select("etnia", "grupo_ocupacion", "nivel_de_instruccion", "ingreso_laboral", "rama_actividad", "sectorizacion","genero" ,"anio" ).where($"etnia" === "1 - Indígena")
@@ -70,21 +70,21 @@ val dataMon = data.select("etnia", "grupo_ocupacion", "nivel_de_instruccion", "i
 val dataMes = data.select("etnia", "grupo_ocupacion", "nivel_de_instruccion", "ingreso_laboral", "rama_actividad", "sectorizacion","genero","anio").where($"etnia" === "6 - Mestizo")
 val dataBla = data.select("etnia", "grupo_ocupacion", "nivel_de_instruccion", "ingreso_laboral", "rama_actividad", "sectorizacion","genero","anio").where($"etnia" === "7 - Blanco")
 
-val data3Etnias = data.select("etnia", "grupo_ocupacion", "nivel_de_instruccion", "ingreso_laboral", "rama_actividad", "sectorizacion","genero" ,"anio", "edad" ).where($"etnia" === "1 - Indígena" || $"etnia" === "5 - Montubio" || $"etnia" === "6 - Mestizo" || $"etnia" === "7 - Blanco") 
+val data4Etnias = data.select("etnia", "grupo_ocupacion", "nivel_de_instruccion", "ingreso_laboral", "rama_actividad", "sectorizacion","genero" ,"anio", "edad" ).where($"etnia" === "1 - Indígena" || $"etnia" === "5 - Montubio" || $"etnia" === "6 - Mestizo" || $"etnia" === "7 - Blanco") 
 ```
 ### Salarios máximos de cada etnia (Global)
-Para esta consulta y aprovechando los DataFrame creados anteriormente, haremos uso de ***data3Etnias*** y aplicaremos un ```groupBy()``` según la columna etnia como lo hicimos en una consulta anterior. A continuación aplicaremos otra función de agregación, ```max()``` que sirve para sacar el dato máximo de un conjunto de filas y le mandaremos como parámetro el ingreso_laboral. Esta función la aplicaremos dentro de un método llamado ```agg()```, el cual nos permite añadir una columna según las sentencias ubicadas como parámetros; usamos este método para definir un alias, es decir un nuevo titulo para la columna agregada, esto se lo hace por medio de un "as" seguido del nombre que le queremos poner a nuestra columna entre comillas.
+Para esta consulta y aprovechando los DataFrame creados anteriormente, haremos uso de ***data4Etnias*** y aplicaremos un ```groupBy()``` según la columna etnia como lo hicimos en una consulta anterior. A continuación aplicaremos otra función de agregación, ```max()``` que sirve para sacar el dato máximo de un conjunto de filas y le mandaremos como parámetro el ingreso_laboral. Esta función la aplicaremos dentro de un método llamado ```agg()```, el cual nos permite añadir una columna según las sentencias ubicadas como parámetros; usamos este método para definir un alias, es decir un nuevo titulo para la columna agregada, esto se lo hace por medio de un "as" seguido del nombre que le queremos poner a nuestra columna entre comillas.
 
 Por ultimo usamos un ```sort()``` para ordenar los resultados de manera ascendente según la etnia
 
 Todo éste código lo ubicamos dentro de un ```display()``` para obtener una mejor visualización 
 ```scala
-display(data3Etnias.groupBy("etnia").agg(max("ingreso_laboral")as "Ingreso Laboral Maximo").sort("etnia"))
+display(data4Etnias.groupBy("etnia").agg(max("ingreso_laboral")as "Ingreso Laboral Maximo").sort("etnia"))
 ```
 ### Salarios mínimos de cada etnia (Global)
 Se procede de la misma forma que en la consulta anterior, con la diferencia que la función de agregación usada será ```min()``` y el nuevo alias a la columna agregada será diferente
 ```scala
-display(data3Etnias.groupBy("etnia").agg(min("ingreso_laboral")as "Ingreso Laboral Minimo").orderBy("etnia"))
+display(data4Etnias.groupBy("etnia").agg(min("ingreso_laboral")as "Ingreso Laboral Minimo").orderBy("etnia"))
 ```
 ### Salarios máximos de cada etnia (Por año)
 Para realizar esta consulta necesitaremos un nuevo concepto que es **pivote**, esto es una agregación donde una o más columnas de agrupación tienen sus valores distintos transpuestos en columnas individuales.
@@ -93,34 +93,33 @@ Este concepto se lo puede aplicar por medio de la función ```pivot()```, y en n
 
 Ahora, nuestra consulta empezará agrupando cada uno de los años mediante un ```groupBy()``` a nuestro DataFrame ***data3Etnias***, y luego aplicaremos la función pivote según cada etnia; ahora, como ya no necesitamos agregar una nueva columna para obtener el valor máximo del salario (lo calcularemos en cada una de las columnas pivote) lo que haremos será simplemente aplicar la función de agregación ```max()``` sin la función ```agg()```, y enviándole como parámetro el ingreso_laboral; por ultimo aplicaremos un ```sort()``` según los años y todo esto lo visualizaremos en un ```display()```.
 ```scala
-display(data3Etnias.groupBy("anio").pivot("etnia").max("ingreso_laboral").orderBy("anio"))
+display(data4Etnias.groupBy("anio").pivot("etnia").max("ingreso_laboral").orderBy("anio"))
 ```
 ### Salarios mínimos de cada etnia (Por años)
 Realizaremos las mismas sentencias que en la consulta anterior, con la única diferencia de que la función de agregación a usar será ```min()``` 
 ```scala
-display(data3Etnias.groupBy("anio").pivot("etnia").min("ingreso_laboral").orderBy("anio"))
+display(data4Etnias.groupBy("anio").pivot("etnia").min("ingreso_laboral").orderBy("anio"))
 ```
 ### Salario promedio de cada etnia (Global)
-De igual forma que en las consultas anteriores, usaremos ***data3Etnias*** para realizar esta consulta. Empezaremos aplicándole un ```groupBy()``` según las etnias. Seguido aplicaremos un ```agg()``` para agregar una columna adicional; dentro de este le aplicaremos una nueva función llamada ```round()```, que nos servirá para redondear un decimal a su entero mas próximo, y dentro de esta usaremos la función de agregación ```avg()```, enviándole como parámetro el ingreso_laboral, lo que nos devolverá el promedio del ingreso_laboral de cada fila en los grupos generados; finalmente dentro de nuestro ```agg()``` le aplicaremos un as y le pondremos un titulo mas descriptivo a la columna generada.
+De igual forma que en las consultas anteriores, usaremos ***data4Etnias*** para realizar esta consulta. Empezaremos aplicándole un ```groupBy()``` según las etnias. Seguido aplicaremos un ```agg()``` para agregar una columna adicional; dentro de este le aplicaremos una nueva función llamada ```round()```, que nos servirá para redondear un decimal a su entero mas próximo, y dentro de esta usaremos la función de agregación ```avg()```, enviándole como parámetro el ingreso_laboral, lo que nos devolverá el promedio del ingreso_laboral de cada fila en los grupos generados; finalmente dentro de nuestro ```agg()``` le aplicaremos un as y le pondremos un titulo mas descriptivo a la columna generada.
 
 Luego aplicaremos un ```sort()``` según las etnias para ordenar nuestros resultados
 
 Todas estas sentencias se las colocará dentro de un ```display()``` como función de visualización.
 ```scala
-display(data3Etnias.groupBy("etnia").agg(round(avg("ingreso_laboral"))as "Ingreso Laboral Promedio").orderBy("etnia"))
+display(data4Etnias.groupBy("etnia").agg(round(avg("ingreso_laboral"))as "Ingreso Laboral Promedio").orderBy("etnia"))
 ```
 ### Salario promedio de cada etnia (Por año)
-Usando ***data3Etnias** le aplicaremos un ```groupBy()``` según los años, y le aplicaremos la función ```pivot()``` según la columna etnia, luego usaremos la función ```agg()``` de la misma forma que el la consulta anterior (sacando el promedio y redondeando), pero sin darle un alias, pues cada promedio se agregará a las columnas pivote generadas. A continuación aplicamos un ```sort()``` y como parámetro los años. 
+Usando ***data4Etnias** le aplicaremos un ```groupBy()``` según los años, y le aplicaremos la función ```pivot()``` según la columna etnia, luego usaremos la función ```agg()``` de la misma forma que el la consulta anterior (sacando el promedio y redondeando), pero sin darle un alias, pues cada promedio se agregará a las columnas pivote generadas. A continuación aplicamos un ```sort()``` y como parámetro los años. 
 
 Todas estas sentencias se las colocará dentro de un ```display()``` como función de visualización.
 ```scala
-display(data3Etnias.groupBy("anio").pivot("etnia").agg(round(avg("ingreso_laboral"))).sort("anio"))
+display(data4Etnias.groupBy("anio").pivot("etnia").agg(round(avg("ingreso_laboral"))).sort("anio"))
 ```
 ### Porcentaje donde Ingreso Laboral sea menor al salario básico, de acuerdo a cada Etnia
-Usando ***data3Etnias** le aplicaremos un ```groupBy()``` según la etnia; luego le aplicamos un ```pivot()```, pero esta vez le enviaremos una expresión logica, para lo cual usaremos un ```$``` adelante del nombre de la columna ingreso_laboral para poder operar y compararemos aquellos que son mayores a 400, la cual nos lanzará 3 resultados posibles que funcionaran como pivotes: true, false y null
+Usando ***data4Etnias** le aplicaremos un ```groupBy()``` pero esta vez le enviaremos una expresión lógica, para lo cual usaremos un ```$``` adelante del nombre de la columna ingreso_laboral para poder operar y compararemos aquellos que son mayores a 400, la cual nos lanzará 3 resultados posibles: true, false y null. Luego usaremos un ```pivot()``` por etnia y le aplicaremos un ```count```.
 
 Luego aplicamos un ```sort()``` según la etnia, y todas estas sentencias se las colocará dentro de un ```display()``` como función de visualización.
 ```scala
-display(data3Etnias.groupBy("etnia").pivot($"ingreso_laboral" < 400).count.sort("etnia"))
+display(data4Etnias.groupBy("etnia").pivot($"ingreso_laboral" < 400).count.sort("etnia"))
 ```
-Esto nos dará una buena 

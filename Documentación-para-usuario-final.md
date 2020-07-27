@@ -89,7 +89,7 @@ Pero aun hay mas, en las gráficas  se puede evidenciar que el Ecuador es un pa�
 <h2>DISTRIBUCIÓN DE LA SECTORIZACIÓN SEGÚN CADA ETNIA</h2>
 
 <p> 
-<img src="https://github.com/Shomira/Proyecto-PAvanzada/blob/master/img/DocumentacionUsuarioFinal/11_EtniasSectoricacion_Principal.PNG" align="left">  
+<img src="https://github.com/Shomira/Proyecto-PAvanzada/blob/master/img/DocumentacionUsuarioFinal/11_EtniasSectoricacion_Principal.PNG" align="center">  
 
 Dentro de campo <b>Sectorización</b> existe 4 sectores, la gráfica representa el número de personas de cada etnia que pertenecen a ese sector.
 <br/>
@@ -101,7 +101,7 @@ Por cuestiones de hacer mas entendible la gráfica se ha desglosado las etnias, 
 <li type = square align = "center" ><b>ETNIAS MESTIZO - INDÍGENA</b></li>
 <br/>
 <p>
-<img src="https://github.com/Shomira/Proyecto-PAvanzada/blob/master/img/DocumentacionUsuarioFinal/12_EtniasSectorizacionIndigenaMestizo.PNG" align="left"> 
+<img src="https://github.com/Shomira/Proyecto-PAvanzada/blob/master/img/DocumentacionUsuarioFinal/12_EtniasSectorizacionIndigenaMestizo.PNG" align="center"> 
 En la etnia <b>MESTIZO</b> dentro el Sector Formal constan <b>249058</b>  personas de su población, sin embargo en el <b>Sector Informal</b> se puede evidenciar que constan una cantidad cerca a la  del Sector Formal, como se menciono al inicio la población de esta etnia es de <u><b>491923</b></u>, entonces se puede deducir que existe una población de <u><b>242865</b></u> personas que <b>NO</b> consta en el sector Formal, este número representa  casi la mitad de toda la población de la etnia <b>MESTIZO</b> .
 <br/>
 En cuanto a la etnia <b>INDÍGENA</b> en el <b>Sector Informal</b> se cuadriplica con respecto a la población que pertenece al <b>Sector Formal</b>.  
@@ -110,7 +110,7 @@ En cuanto a la etnia <b>INDÍGENA</b> en el <b>Sector Informal</b> se cuadriplic
 <li type = square align = "center" ><b>ETNIAS MONTUBIO- BLANCO</b></li>
 <br/>
 <p>
-<img src="https://github.com/Shomira/Proyecto-PAvanzada/blob/master/img/DocumentacionUsuarioFinal/13_EtniasSectorizacionMontubioBlanco.PNG" align="left"> 
+<img src="https://github.com/Shomira/Proyecto-PAvanzada/blob/master/img/DocumentacionUsuarioFinal/13_EtniasSectorizacionMontubioBlanco.PNG" align="center"> 
 La etnia <b>MONTUBIO</b>  cuenta con 14156 personas en el Sector Informal que es mas que una duplicación con respecto a la población <b>MONTUBIA</b> que pertenece al sector formal.
 <br/>
 Por otra parte de acuerdo a la visualización gráfica  la etnia <b>BLANCO</b> Entre el Sector Formal e Informal existe una diferencia de <b>1262</b> personas, dado que existen dos sectores mas, entonces se podría afirmar que la mitad de la población pertenece al <b>Sector Formal</b> y la otra mitad <b>NO</b> pertenece al <b>Sector Formal</b>.

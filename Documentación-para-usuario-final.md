@@ -15,6 +15,7 @@ Para realizar un mejor análisis se eligió las cuatro  etnias que mas han parti
 </p>
 <br clear="left"> 
  <h3>FRECUENCIA DE DATOS EN LAS 4 ETNIAS PRINCIPALES<h3>
+<p>
 <img src="https://github.com/Shomira/Proyecto-PAvanzada/blob/master/img/DocumentacionUsuarioFinal/2_4EtniasNumero.PNG" align = "center">  
 </p>
 <h1 align = "center">ANÁLISIS EXPLORATORIO DE DATOS</h1>

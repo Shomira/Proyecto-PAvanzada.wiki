@@ -72,9 +72,9 @@ Para el análisis se ha considerado que el Ingreso laboral mínimo es $400, la g
  
 La partición azul representa el porcentaje de nulos que se ha encontrado, la de color naranja el porcentaje de personas que su ingreso laboral es menor al básico, finalmente  la partición de color verde son las que su salario no es menor al básico.  
 Es evidente que el porcentaje tan elevado de personas que gana menos que el salario Básico, aun mas en la etnia <b>MONTUBIO</b> mas de la mitad de su población tiene un Salario menor al Básico. 
-</p>
+</p >
 <h2>DISTRIBUCIÓN DE LOS GRUPOS DE OCUPACIÓN SEGÚN CADA ETNIA</h2>
-<p> 
+<p align = "justify"> 
 <img src="https://github.com/Shomira/Proyecto-PAvanzada/blob/master/img/DocumentacionUsuarioFinal/10_EtniasGrupoocupacion.PNG" align="left">  
 <br/>
 
@@ -86,11 +86,10 @@ Otro Grupo de ocupación que resalta con un gran porcentaje  es el de  <b>Trabaj
 <br/>
 Pero aun hay mas, en las gráficas  se puede evidenciar que el Ecuador es un país que la mayoría de su población se dedica a trabajos que permiten abastecerse a si mismo, obviando  la formación académica ya que el grupo de profesionales e Intelectuales esta en un porcentaje muy bajo en las etnias <b>INDÍGENA</b> con <b>3%</b> y <b>MONTUBIO</b> con <b>2%</b>, ya que el mayor porcentaje radica en el área de trabajos no calificados, sin embargo en la etnia <b>MESTIZO</b> Y <b>BLANCO</b> el porcentaje de personas que pertenecen a este grupo se triplica con relación a la etnia <b>INDÍGENA</b> Y <b>MONTUBIO</b> , aun así es un porcentaje que alcanza la mitad  respecto a los  grupos de ocupación de trabajos no calificados, operaciones elementales, pesqueros y agropecuarios,  y trabajos de los servicio y comerciantes.
 </p>
+
 <h2>DISTRIBUCIÓN DE LA SECTORIZACIÓN SEGÚN CADA ETNIA</h2>
-
-<p> 
+<p align = "justify"> 
 <img src="https://github.com/Shomira/Proyecto-PAvanzada/blob/master/img/DocumentacionUsuarioFinal/11_EtniasSectoricacion_Principal.PNG" align="center">  
-
 Dentro de campo <b>Sectorización</b> existe 4 sectores, la gráfica representa el número de personas de cada etnia que pertenecen a ese sector.
 <br/>
 En el <b>SECTOR INFORMAL</b> la etnia <b>MESTIZO</b> con <b>187126</b>  se encuentra tres veces por arriba de la etnia <b>INDÍGENA</b> y aun mas respecto a las otras etnias.
@@ -98,18 +97,20 @@ En el <b>SECTOR INFORMAL</b> la etnia <b>MESTIZO</b> con <b>187126</b>  se encue
 Por cuestiones de hacer mas entendible la gráfica se ha desglosado las etnias, <b>MESTIZO</b> con <b>INDÍGENA</b>  y  <b>MONTUBIO</b> con <b>BLANCO</b>.
  </p>
 <br clear="left"> 
+
 <li type = square align = "center" ><b>ETNIAS MESTIZO - INDÍGENA</b></li>
 <br/>
-<p>
+<p align = "justify">
 <img src="https://github.com/Shomira/Proyecto-PAvanzada/blob/master/img/DocumentacionUsuarioFinal/12_EtniasSectorizacionIndigenaMestizo.PNG" align="center"> 
 En la etnia <b>MESTIZO</b> dentro el Sector Formal constan <b>249058</b>  personas de su población, sin embargo en el <b>Sector Informal</b> se puede evidenciar que constan una cantidad cerca a la  del Sector Formal, como se menciono al inicio la población de esta etnia es de <u><b>491923</b></u>, entonces se puede deducir que existe una población de <u><b>242865</b></u> personas que <b>NO</b> consta en el sector Formal, este número representa  casi la mitad de toda la población de la etnia <b>MESTIZO</b> .
 <br/>
 En cuanto a la etnia <b>INDÍGENA</b> en el <b>Sector Informal</b> se cuadriplica con respecto a la población que pertenece al <b>Sector Formal</b>.  
 </p>
 <br clear="left"> 
+
 <li type = square align = "center" ><b>ETNIAS MONTUBIO- BLANCO</b></li>
 <br/>
-<p>
+<p align = "justify">
 <img src="https://github.com/Shomira/Proyecto-PAvanzada/blob/master/img/DocumentacionUsuarioFinal/13_EtniasSectorizacionMontubioBlanco.PNG" align="center"> 
 <br/>
 La etnia <b>MONTUBIO</b>  cuenta con 14156 personas en el Sector Informal que es mas que una duplicación con respecto a la población <b>MONTUBIA</b> que pertenece al sector formal.
@@ -117,8 +118,9 @@ La etnia <b>MONTUBIO</b>  cuenta con 14156 personas en el Sector Informal que es
 Por otra parte de acuerdo a la visualización gráfica  la etnia <b>BLANCO</b> Entre el Sector Formal e Informal existe una diferencia de <b>1262</b> personas, dado que existen dos sectores mas, entonces se podría afirmar que la mitad de la población pertenece al <b>Sector Formal</b> y la otra mitad <b>NO</b> pertenece al <b>Sector Formal</b>.
 </p>
 <br clear="left"> 
+
 <h2>DISTRIBUCIÓN DE LOS NIVELES DE INSTRUCCIÓN SEGÚN CADA ETNIA</h2>
-<p> 
+<p align = "justify"> 
 <img src="https://github.com/Shomira/Proyecto-PAvanzada/blob/master/img/DocumentacionUsuarioFinal/14_Etnias%20Niveles%20de%20Instruccion.PNG" align="left">  
 En el  nivel de instrucción PRIMARIA es donde se ubica más población e cada una de las 4 etnias analizadas, en la etnia MESTIZA  dado que es la etnia con más población en el nivel de instrucción PRIMARIA con 150377 supera los 146663 que  tienen  un nivel de instrucción SECUNDARIA y aun mas al SUPERIOR UNIVERSITARIO con 100134, nos da una noción del por que existen mas personas en el grupo de ocupación de trabajadores no calificados, la falta de un título académico  en muchos casos limita a las personas a exigir un trabajo estable.
 <br/>

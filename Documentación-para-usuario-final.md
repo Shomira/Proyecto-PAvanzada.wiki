@@ -36,9 +36,11 @@ Aunque la tabla no muestra datos tan relevantes es muy  importante tomar en cuen
 <p align = "justify"> 
 <img src="https://github.com/Shomira/Proyecto-PAvanzada/blob/master/img/DocumentacionUsuarioFinal/5_EtniasIngresoMaximoAnios.PNG" align="left">  
 En la etnia <b>MESTIZO</b> es evidente que Su ingreso laboral  máximo se mantiene con una gran ventaja  respecto a las otras etnias en cada año igual que de manera global, aun considerando que en el año <b>2019</b> su ingreso laboral maximo fue de <b>82200</b> casi la mitad del ingreso laboral que en el año <b>2017</b>, ya que en dicho año alcanzó los <b>146030</b> como ingreso laboral máximo.  
-  
+</p>
+<p align = "justify">
 Con respecto a las otras etnias que tenían una población más baja, la etnia <b>INDÍGENA</b> en su ingreso laboral  máximo la variación fue mínima,  en los primeros 4 años no sobrepaso los <b>12260</b>, sin embargo ya para el año <b>2019</b> hubo un gran incremento triplicándose este valor hasta alcanzar los<b><u>44234</u></b>.  
-
+</p>
+<p align = "justify">
 La otra etnia que causa conmoción es la etnia <b>BLANCO</b> en el <b> 2015</b> su Ingreso laboral fue de <b>38500 </b> en el <b>2016 </b> bajo hasta que en el año <b>2018 </b> alcanzó un ingreso laboral máximo de <b>60000 </b> y es en el año <u><b>2019 </b></u> que su ingreso laboral máximo bajo <b><u>una tercera parte respecto al año 2018</u></b>, por ultimo la etnia <b>MONTUBIO</b> a pesar de tener un ingreso laboral bajo, su variación no es tan notoria,pero se puede afirmar que en el año <b><u>2015</u> su ingreso laboral era cerca de <b><u>tres veces más que en el año 2019</u></b>.
 </p>
 <br clear="left"> 

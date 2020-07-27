@@ -111,6 +111,7 @@ En cuanto a la etnia <b>INDÍGENA</b> en el <b>Sector Informal</b> se cuadriplic
 <br/>
 <p>
 <img src="https://github.com/Shomira/Proyecto-PAvanzada/blob/master/img/DocumentacionUsuarioFinal/13_EtniasSectorizacionMontubioBlanco.PNG" align="center"> 
+<br/>
 La etnia <b>MONTUBIO</b>  cuenta con 14156 personas en el Sector Informal que es mas que una duplicación con respecto a la población <b>MONTUBIA</b> que pertenece al sector formal.
 <br/>
 Por otra parte de acuerdo a la visualización gráfica  la etnia <b>BLANCO</b> Entre el Sector Formal e Informal existe una diferencia de <b>1262</b> personas, dado que existen dos sectores mas, entonces se podría afirmar que la mitad de la población pertenece al <b>Sector Formal</b> y la otra mitad <b>NO</b> pertenece al <b>Sector Formal</b>.

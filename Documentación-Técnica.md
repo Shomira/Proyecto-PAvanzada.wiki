@@ -58,19 +58,17 @@ display(data.groupBy("etnia").count.sort(desc("count")))
 ### Definición de DataFrames de interés
 Al tener una cantidad de datos considerablemente grande, procederemos a extraer varios DataFrame que contengan solo porciones de los datos que son de interés para este análisis, con el fin de optimizar los procesos al trabajar con una menor densidad de datos.
 
-Para extraerlos haremos uso de algunos métodos básicos, que veremos frecuentemente en la mayoría de consultas del análisis. Mediante el método ```select()```, el cual, como su nombre lo indica, nos permite seleccionar columnas especificas de nuestro DataFrame, descartando así las demás; y el método ```where()```, que sirve para filtrar aquellos datos de una columna determinada que cumplan una condición establecida.
+Para extraerlos haremos uso del método ```where()```, que sirve para filtrar aquellos datos de una columna determinada que cumplan una condición establecida.
 
-En este análisis crearemos 5 DataFrames, que corresponderán a datos específicos de las etnias Mestizo, Indígena, Montubio, Blanco y una que contendrá los datos de las 4 etnias juntas.
-
-Primero, respecto a la etnia Mestizo, aplicaremos a nuestro "data" el método ```select()```, enviándole como parámetros las columnas: "etnia", "grupo_ocupacion", "nivel_de_instruccion", "ingreso_laboral", "rama_actividad", "sectorizacion","genero", "anio" y "edad". Seguido utilizaremos el método ```where()```, y filtraremos según la condición de que la fila tenga como "etnia" a la Mestiza; en este filtro de debe anteponer ```$``` a la columna que se desea comparar, el cual convierte a nuestro dato de etnia en un objeto, permitiendo que sea comparado mediante operadores lógicos (el operador lógico de igualdad en Spark es un triple igual ```===```; y el ***o*** lógico es ```||```).
-Crearemos un valor para cada DataFrame que deseamos crear, con los datos de las etnias de interés, que para el ultimo será 
+En este análisis crearemos 5 DataFrames, que corresponderán a datos específicos de las etnias Mestizo, Indígena, Montubio, Blanco y una que contendrá los datos de las 4 etnias juntas. Utilizaremos el método ```where()``` en nuestro **data**, y filtraremos según la condición de que la fila tenga como "etnia" a la Mestiza; en este filtro de debe anteponer ```$``` a la columna que se desea comparar, el cual convierte a nuestro dato de etnia en un objeto, permitiendo que sea comparado mediante operadores lógicos (el operador lógico de igualdad en Spark es un triple igual ```===```; y el ***o*** lógico es ```||```).
+Crearemos un valor para cada DataFrame que deseamos crear, con los datos de las etnias de interés, que para el ultimo serán las 4 etnias juntas, concatenando las condiciones del ```where()``` de las anteriores sentencias mediante un "o".
 ```scala
-val dataInd = data.select("etnia", "grupo_ocupacion", "nivel_de_instruccion", "ingreso_laboral", "rama_actividad", "sectorizacion","genero" ,"anio" ).where($"etnia" === "1 - Indígena")
-val dataMon = data.select("etnia", "grupo_ocupacion", "nivel_de_instruccion", "ingreso_laboral", "rama_actividad", "sectorizacion","genero","anio").where($"etnia" === "5 - Montubio")
-val dataMes = data.select("etnia", "grupo_ocupacion", "nivel_de_instruccion", "ingreso_laboral", "rama_actividad", "sectorizacion","genero","anio").where($"etnia" === "6 - Mestizo")
-val dataBla = data.select("etnia", "grupo_ocupacion", "nivel_de_instruccion", "ingreso_laboral", "rama_actividad", "sectorizacion","genero","anio").where($"etnia" === "7 - Blanco")
+val dataInd = data.where($"etnia" === "1 - Indígena")
+val dataMon = data.where($"etnia" === "5 - Montubio")
+val dataMes = data.where($"etnia" === "6 - Mestizo")
+val dataBla = data.where($"etnia" === "7 - Blanco")
 
-val data4Etnias = data.select("etnia", "grupo_ocupacion", "nivel_de_instruccion", "ingreso_laboral", "rama_actividad", "sectorizacion","genero" ,"anio", "edad" ).where($"etnia" === "1 - Indígena" || $"etnia" === "5 - Montubio" || $"etnia" === "6 - Mestizo" || $"etnia" === "7 - Blanco") 
+val data4Etnias = data.where($"etnia" === "1 - Indígena" || $"etnia" === "5 - Montubio" || $"etnia" === "6 - Mestizo" || $"etnia" === "7 - Blanco") 
 ```
 ### Salarios máximos de cada etnia (Global)
 Para esta consulta y aprovechando los DataFrame creados anteriormente, haremos uso de ***data4Etnias*** y aplicaremos un ```groupBy()``` según la columna etnia como lo hicimos en una consulta anterior. A continuación aplicaremos otra función de agregación, ```max()``` que sirve para sacar el dato máximo de un conjunto de filas y le mandaremos como parámetro el ingreso_laboral. Esta función la aplicaremos dentro de un método llamado ```agg()```, el cual nos permite añadir una columna según las sentencias ubicadas como parámetros; usamos este método para definir un alias, es decir un nuevo titulo para la columna agregada, esto se lo hace por medio de un "as" seguido del nombre que le queremos poner a nuestra columna entre comillas.
@@ -174,11 +172,11 @@ Para este apartado, realizaremos el mismo proceso por separado para cada etnia d
 
 Aquí lo que buscamos es extraer un DataFrame con todos los outliers de la columna ingreso_laboral según cada etnia independiente.
 
-Primero, seleccionamos por medio de un ```select()``` la columna de ingreso laboral de nuestro DataFrame individual, aplicamos la función ```summary()```, la cual genera datos específicos de a columna (count, mean, stdden, min, max y cuartiles); y procedemos a mostrar estos resultados por medio de la función ```show()```.
+Primero, hacemos uso de un ```select()```, que como su nombre lo indica, nos permite seleccionar columnas especificas de nuestro DataFrame, descartando así las demás, y seleccionamos la columna de ingreso laboral de nuestro DataFrame individual, luego aplicamos la función ```summary()```, la cual genera datos específicos de a columna (count, mean, stdden, min, max y cuartiles); y procedemos a mostrar estos resultados por medio de la función ```show()```.
 ```scala
 dataInd.select("edad").summary().show()
 ```
-Luego crearemos un nuevo DataFrame (dfEdadInd) seleccionando solamente la columna ingreso_laboral y filtrando del anterior aquellos en los no sea su valor nulo.
+Luego crearemos un nuevo DataFrame (dfEdadInd) mediante el método ```select()``` y a ésta le enviaremos solamente la columna ingreso_laboral y filtraremos aquellos en los no sea su valor nulo mediante un ```where()```.
 ```scala
 val dfEdadInd = dataInd.select("edad").where($"edad".isNotNull)
 ```
@@ -198,4 +196,4 @@ Para esto haremos uso de criterios estadísticos, siendo los limites superior e 
 val inferiorS = avgS - 3 * stdDesvS
 val superiorS = avgS + 3 * stdDesvS
 ```
-Finalmente pasamos a crear nuestro DataFrame sin los outliers detectados, cabe recalcar que solo consideraremos los superiores, pues según los datos generados hasta aquí, el limite inferior es negativo, y ningún salario laboral se encuentra en ese rango. Para esto definimos un nuevo valor el cual será el resultado de, a nuestro DataFrame **dfSueldoInd** le aplicaremos un ```where()``` con la condición de que el ingreso laboral sea menor
+Finalmente pasamos a crear nuestro DataFrame solamente con los outliers detectados, cabe recalcar que solo consideraremos los superiores, pues según los datos generados hasta aquí, el limite inferior es negativo, y ningún salario laboral se encuentra en ese rango. Para esto definimos un nuevo valor el cual será el resultado de, a nuestro DataFrame **data**, aplicarle un ```where()``` con la condición de que el ingreso laboral sea mayor al limite superior previamente calculado.

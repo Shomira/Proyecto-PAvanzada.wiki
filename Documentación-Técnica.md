@@ -159,3 +159,13 @@ Procedemos igual que en la consulta anterior, con la diferencia de que en esta c
  ```scala
 display(data4Etnias.filter($"sectorizacion" === "2 - Sector Informal").groupBy($"rama_actividad").pivot($"etnia").count.sort("rama_actividad"))
 ```
+### Distribución de personas en cada rama de actividad que tengan un nivel de instrucción primaria según cada etnia
+Procedemos igual que en la consulta anterior, con la diferencia en el ```filter()``` se aplicará la condición de que el nivel de instrucción de cada fila sea primaria.
+ ```scala
+display(data4Etnias.filter($"nivel_de_instruccion" === "04 - Primaria").groupBy($"rama_actividad").pivot($"etnia").count.orderBy("rama_actividad"))
+```
+### Distribución de personas en cada rama de actividad que tengan un nivel de instrucción secundaria según cada etnia
+Procedemos igual que en la consulta anterior, con la diferencia en el ```filter()``` se aplicará la condición de que el nivel de instrucción de cada fila sea secundaria.
+ ```scala
+display(data4Etnias.filter($"nivel_de_instruccion" === "06 - Secundaria").groupBy($"rama_actividad").pivot($"etnia").count.orderBy("rama_actividad"))
+```

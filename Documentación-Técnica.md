@@ -117,9 +117,34 @@ Todas estas sentencias se las colocará dentro de un ```display()``` como funci�
 display(data4Etnias.groupBy("anio").pivot("etnia").agg(round(avg("ingreso_laboral"))).sort("anio"))
 ```
 ### Porcentaje donde Ingreso Laboral sea menor al salario básico, de acuerdo a cada Etnia
-Usando ***data4Etnias** le aplicaremos un ```groupBy()``` pero esta vez le enviaremos una expresión lógica, para lo cual usaremos un ```$``` adelante del nombre de la columna ingreso_laboral para poder operar y compararemos aquellos que son mayores a 400, la cual nos lanzará 3 resultados posibles: true, false y null. Luego usaremos un ```pivot()``` por etnia y le aplicaremos un ```count```.
+Usando ***data4Etnias** le aplicaremos un ```groupBy()``` pero esta vez le enviaremos una expresión lógica, para lo cual usaremos un ```$``` adelante del nombre de la columna ingreso_laboral para poder operar y compararemos aquellos que son mayores a 400, la cual nos lanzará 3 resultados posibles: true, false y null; seguido le aplicaremos un ```as``` para darle un título a esta nueva columna. Luego usaremos un ```pivot()``` por etnia y le aplicaremos un ```count```.
 
-Luego aplicamos un ```sort()``` según la etnia, y todas estas sentencias se las colocará dentro de un ```display()``` como función de visualización.
+Todas estas sentencias se las colocará dentro de un ```display()``` como función de visualización.
 ```scala
 display(data4Etnias.groupBy("etnia").pivot($"ingreso_laboral" < 400).count.sort("etnia"))
+```
+### Porcentaje donde el campo Ingreso Laboral es Nulo, de acuerdo a cada Etnia
+De la misma manera que en la sentencia anterior, usamos ***data4Etnias** y le aplicaremos un ```groupBy()``` pero esta vez le enviaremos la expresión lógica, evaluando aquellos valores del campo ingreso_laboral que sean nulos y le pondremos igualmente un alias. Luego usaremos un ```pivot()``` por etnia y le aplicaremos un ```count```.
+
+Todas estas sentencias se las colocará dentro de un ```display()``` como función de visualización.
+```scala
+display(data4Etnias.groupBy($"ingreso_laboral".isNull as "Ingreso Laboral nulo").pivot("etnia").count)
+```
+### Distribución de los Grupos de Ocupación según cada Etnia
+Para realizar la distribución empezaremos realizando a ***data4Etnias**  un ```groupBy()``` según los grupos de ocupación, y luego haciéndole un ```pivot()``` por etnia. Entonces procedemos a aplicarle un  ```count```, y para una mejor visualización, aplicamos un ```sort()``` según los grupos de ocupación.
+Todas estas sentencias se las colocará dentro de un ```display()``` como función de visualización.
+```scala
+display(data4Etnias.groupBy($"grupo_ocupacion").pivot("etnia").count.sort("grupo_ocupacion"))
+```
+### Distribución de la Sectorización según cada Etnia
+Procedemos de la misma forma que en la sentencia anterior, pero realizando a ***data4Etnias**  un ```groupBy()``` y el ```sort()``` según la sectorización.
+```scala
+display(data4Etnias.groupBy("sectorizacion").pivot("etnia").count.orderBy("sectorizacion"))
+```
+### ¿Que porcentaje de personas que tienen un nivel de instrucción "Superior Universitario" ganan menos que el salario básico?
+Para esta consulta, a  ***data4Etnias**  le realizaremos un ```filter()```, que, como su nombre lo indica sirve para filtrar y funciona de manera parecida al ```where()```; a éste le enviaremos la condición de que el nivel de instrucción sea igual al nivel superior universitario.
+
+Luego, como en una consulta anterior, aplicaremos un  ```groupBy()``` para la condición de que su salario sea menor al básico y le asignamos un alias. Luego aplicamos un ```pivot()``` según las etnias y la función de agregación ```count```.
+```scala
+display(data4Etnias.filter($"nivel_de_instruccion" === "09 - Superior Universitario" ).groupBy($"ingreso_laboral" < 400 as "Ingreso Laboral Menor que el Básico").pivot("etnia").count)
 ```

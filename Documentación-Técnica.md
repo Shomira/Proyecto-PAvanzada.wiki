@@ -169,3 +169,8 @@ Procedemos igual que en la consulta anterior, con la diferencia en el ```filter(
  ```scala
 display(data4Etnias.filter($"nivel_de_instruccion" === "06 - Secundaria").groupBy($"rama_actividad").pivot($"etnia").count.orderBy("rama_actividad"))
 ```
+### OUTLIERS SUELDO
+Para este apartado, realizaremos el mismo proceso por separado para cada etnia de interés utilizando los DataFrames independientes definidos en el tercer bloque de código, por lo que solamente se explicará los procesos de manera general y se lo implementará para los 4 de manera independiente.
+
+Primero, seleccionamos por medio de un ```select()``` la columna de ingreso laboral de nuestro DataFrame individual, aplicamos la función ```summary()```, la cual genera datos específicos de a columna (count, mean, stdden, min, max y cuartiles); y procedemos a mostrar estos resultados por medio de la función ```show()```
+

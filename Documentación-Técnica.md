@@ -170,7 +170,32 @@ Procedemos igual que en la consulta anterior, con la diferencia en el ```filter(
 display(data4Etnias.filter($"nivel_de_instruccion" === "06 - Secundaria").groupBy($"rama_actividad").pivot($"etnia").count.orderBy("rama_actividad"))
 ```
 ### OUTLIERS SUELDO
-Para este apartado, realizaremos el mismo proceso por separado para cada etnia de interés utilizando los DataFrames independientes definidos en el tercer bloque de código, por lo que solamente se explicará los procesos de manera general y se lo implementará para los 4 de manera independiente.
+Para este apartado, realizaremos el mismo proceso por separado para cada etnia de interés utilizando los DataFrames independientes definidos en el tercer bloque de código, por lo que solamente se explicará los procesos para la etnia indígena y para los demás simplemente se deberá replicar con los datos respectivos.
 
-Primero, seleccionamos por medio de un ```select()``` la columna de ingreso laboral de nuestro DataFrame individual, aplicamos la función ```summary()```, la cual genera datos específicos de a columna (count, mean, stdden, min, max y cuartiles); y procedemos a mostrar estos resultados por medio de la función ```show()```
+Aquí lo que buscamos es extraer un DataFrame con todos los outliers de la columna ingreso_laboral según cada etnia independiente.
 
+Primero, seleccionamos por medio de un ```select()``` la columna de ingreso laboral de nuestro DataFrame individual, aplicamos la función ```summary()```, la cual genera datos específicos de a columna (count, mean, stdden, min, max y cuartiles); y procedemos a mostrar estos resultados por medio de la función ```show()```.
+```scala
+dataInd.select("edad").summary().show()
+```
+Luego crearemos un nuevo DataFrame (dfEdadInd) seleccionando solamente la columna ingreso_laboral y filtrando del anterior aquellos en los no sea su valor nulo.
+```scala
+val dfEdadInd = dataInd.select("edad").where($"edad".isNotNull)
+```
+De aquí en adelante haremos uso solamente de este DateFrame. Pues el anterior no provocaría errores en los cálculos debido a los valores nulos.
+
+Ahora sacaremos en un valor la media de nuestro nuevo DataFrame. Para esto aplicaremos un ```select()``` y dentro de éste aplicaremos la función de agregación ```mean()``` enviándole como parámetro la única columna: ingreso_laboral. Esto nos resultará en un DataFrame con una sola columna que guardará el valor de la media. Luego aplicaremos la función ```first()(0)``` para extraer únicamente el primer valor (que en nuestro caso es el único). Finalmente aplicamos la función ```asInstanceOf[]``` enviándole como parámetro "Double", lo cual nos transformará el valor resultante en un tipo de dato double.
+```scala
+val avgS = dfSueldoInd.select(mean("ingreso_laboral")).first()(0).asInstanceOf[Double]
+```
+Ahora, de la misma forma que antes, sacaremos la desviación estándar del DataFrame y la almacenaremos en un valor. Para esto realizamos el mismo proceso que antes, pero con la función de agregación  ```stddev()```
+```scala
+val stdDesvS = dfSueldoInd.select(stddev("ingreso_laboral")).first()(0).asInstanceOf[Double]
+```
+A continuación sacaremos los limites que determinarán los outliers en nuestros datos. Lo haremos sirviéndonos de los valores calculados anteriormente.
+Para esto haremos uso de criterios estadísticos, siendo los limites superior e inferior igual la media más y menos, respectivamente, a 3 veces la desviación estándar.
+ ```scala
+val inferiorS = avgS - 3 * stdDesvS
+val superiorS = avgS + 3 * stdDesvS
+```
+Finalmente pasamos a crear nuestro DataFrame sin los outliers detectados, cabe recalcar que solo consideraremos los superiores, pues según los datos generados hasta aquí, el limite inferior es negativo, y ningún salario laboral se encuentra en ese rango. Para esto definimos un nuevo valor el cual será el resultado de, a nuestro DataFrame **dfSueldoInd** le aplicaremos un ```where()``` con la condición de que el ingreso laboral sea menor

@@ -137,14 +137,25 @@ Todas estas sentencias se las colocará dentro de un ```display()``` como funci�
 display(data4Etnias.groupBy($"grupo_ocupacion").pivot("etnia").count.sort("grupo_ocupacion"))
 ```
 ### Distribución de la Sectorización según cada Etnia
-Procedemos de la misma forma que en la sentencia anterior, pero realizando a ***data4Etnias**  un ```groupBy()``` y el ```sort()``` según la sectorización.
+Procedemos de la misma forma que en la sentencia anterior, pero realizando a ***data4Etnias**  el ```groupBy()``` y el ```sort()``` según la sectorización.
 ```scala
 display(data4Etnias.groupBy("sectorizacion").pivot("etnia").count.orderBy("sectorizacion"))
 ```
 ### ¿Que porcentaje de personas que tienen un nivel de instrucción "Superior Universitario" ganan menos que el salario básico?
-Para esta consulta, a  ***data4Etnias**  le realizaremos un ```filter()```, que, como su nombre lo indica sirve para filtrar y funciona de manera parecida al ```where()```; a éste le enviaremos la condición de que el nivel de instrucción sea igual al nivel superior universitario.
+Para esta consulta, a  ***data4Etnias**  le realizaremos un ```filter()```, que, como su nombre lo indica sirve para filtrar filas según una condición y funciona de manera parecida al ```where()```; a éste le enviaremos la condición de que el nivel de instrucción sea igual al nivel superior universitario.
 
 Luego, como en una consulta anterior, aplicaremos un  ```groupBy()``` para la condición de que su salario sea menor al básico y le asignamos un alias. Luego aplicamos un ```pivot()``` según las etnias y la función de agregación ```count```.
+Finalmente toda esta sentencia la ubicamos dentro de un ```display()``` para su visualización.
 ```scala
 display(data4Etnias.filter($"nivel_de_instruccion" === "09 - Superior Universitario" ).groupBy($"ingreso_laboral" < 400 as "Ingreso Laboral Menor que el Básico").pivot("etnia").count)
+```
+### Distribución de las Ramas de Actividad según cada Etnia
+Aplicaremos aquí el mismo proceso que en las distribuciones anteriores, pero realizando a ***data4Etnias**  el ```groupBy()``` y el ```sort()``` según la rama actividad.
+```scala
+display(data4Etnias.groupBy($"rama_actividad").pivot($"etnia").count.sort("rama_actividad"))
+```
+### Distribución de personas en cada rama de actividad de aquellos ubicados en el SECTOR INFORMAL según cada etnia
+Procedemos igual que en la consulta anterior, con la diferencia de que en esta consulta aplicaremos en un inicio a ***data4Etnias** un ```filter()```, con la condición de que la sectorización de cada fila sea el sector informal.
+ ```scala
+display(data4Etnias.filter($"sectorizacion" === "2 - Sector Informal").groupBy($"rama_actividad").pivot($"etnia").count.sort("rama_actividad"))
 ```

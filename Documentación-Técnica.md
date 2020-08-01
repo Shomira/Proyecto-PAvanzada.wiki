@@ -40,7 +40,25 @@ val data = spark
     .csv("/FileStore/tables/Datos_ENEMDU_PEA_v2.csv")
 ```
 ### Carga de datos (Provincias)
-Se realiza el mismo proceso que en el apartado anterior, pero con unas ligeras diferencias. Al ser distintos CSV, el que contiene las provincias posee otro delimitador, que es el ";"; y además, al ser pocos nuestros datos, no nos daremos el trabajo de crear un esquema para ellos, en su lugar simplemente usaremos un ```option()``` y le pasaremos como parámetro "inferSchema" y "true", lo que hará al gestor inferir los tipos de datos según crea conveniente (este proceso solo es recomendable cuando se confía en que los datos no tendrán ningún error o que haya la necesidad de definir un tipo de dato especial).
+Se realiza el mismo proceso que en el apartado anterior, pero con unas ligeras diferencias. Al ser distintos CSV, el que contiene las provincias posee otro delimitador, que es el ";"; y además, al ser pocos nuestros datos, no nos daremos el trabajo de crear un esquema para ellos, en su lugar simplemente usaremos un ```option()``` y le pasaremos como parámetro "inferSchema" y "true", lo que hará al gestor inferir los tipos de datos según crea conveniente (este proceso solo es recomendable cuando se confía en que los datos no tendrán ningún error o que haya la necesidad de definir un tipo de dato especial). A estos datos se los almacena en un diferente valor.
+```scala
+val dataProv = spark
+    .read
+    .option("delimiter", ";")
+    .option("header","true")
+    .option("inferSchema", "true")
+    .csv("/FileStore/tables/TABLAPROVINCIAS.csv")
+```
+### Carga de Datos(Cantones)
+Se realiza un proceso igual que en el apartado anterior, con la unica diferencia que el delimitador del CSV a cargar es ",", en todo lo demás se realizan las mismas sentencias y se lo almacena en un valor diferente.
+```scala
+val dataCant = spark
+    .read
+    .option("delimiter", ",")
+    .option("header","true")
+    .option("inferSchema", "true")
+    .csv("/FileStore/tables/Cantones.csv")
+```
 ### Frecuencia de los datos según la Etnia
 Ahora que tenemos nuestro DataFrame con todos los datos, empezamos a realizar un análisis respecto a nuestra columna de interés, las etnias, calculando cuantas etnias existen en nuestros datos, y cual es la frecuencia con la que se presentan. 
 

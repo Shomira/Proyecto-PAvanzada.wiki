@@ -161,7 +161,7 @@ Es importante evaluar que rama de actividad predomina en cada etnia, destacando 
 
 <h2>DISTRIBUCIÓN DE PERSONAS EN CADA RAMA DE ACTIVIDAD DE AQUELLOS UBICADOS EN EL SECTOR INFORMAL SEGÚN CADA ETNIA</h2>
 <p align = "justify"> 
-<img src="https://github.com/Shomira/Proyecto-PAvanzada/blob/master/img/DocumentacionUsuarioFinal/16_1DistribucionRamasActividadMestizoIndigena.PNG" align="left">  
+<img src="https://github.com/Shomira/Proyecto-PAvanzada/blob/master/img/DocumentacionUsuarioFinal/16_EtniasDistribucionRamas_Actividad.PNG" align="left">  
 <br/>
 Al haber evaluado anteriormente que el número de personas que pertenecen a un sector informar es muy elevado y en el caso en particular en la etnia <b>MONTUBIO</b> se duplicaba la población que pertenece al <b>sector Informal</b> con respecto a la del <b>sector formal</b> y en la  <b>INDÍGENA<b> la población que pertenece al <b><sector Informal</b> es cuatro veces mas que la que pertenece al <b>sector Formal</b>, es por eso que se ha buscado a que rama de actividad pertenece la población que consta en el <b>sector Informal</b>. Quedándonos en el orden anteriormente especificado, la mayor cantidad de población se dedica a la <b>Agricultura, Comercio,  Construcción</b>
 <p>

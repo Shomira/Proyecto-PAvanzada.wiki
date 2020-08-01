@@ -187,16 +187,12 @@ Procedemos igual que en la consulta anterior, con la diferencia en el ```filter(
  ```scala
 display(data4Etnias.filter($"nivel_de_instruccion" === "06 - Secundaria").groupBy($"rama_actividad").pivot($"etnia").count.orderBy("rama_actividad"))
 ```
-### OUTLIERS SUELDO
+## OUTLIERS INGRESO LABORAL
 Para este apartado, realizaremos el mismo proceso por separado para cada etnia de interés utilizando los DataFrames independientes definidos en el tercer bloque de código, por lo que solamente se explicará los procesos para la etnia indígena y para los demás simplemente se deberá replicar con los datos respectivos.
 
 Aquí lo que buscamos es extraer un DataFrame con todos los outliers de la columna ingreso_laboral según cada etnia independiente.
 
-Primero, hacemos uso de un ```select()```, que como su nombre lo indica, nos permite seleccionar columnas especificas de nuestro DataFrame, descartando así las demás, y seleccionamos la columna de ingreso laboral de nuestro DataFrame individual, luego aplicamos la función ```summary()```, la cual genera datos específicos de a columna (count, mean, stdden, min, max y cuartiles); y procedemos a mostrar estos resultados por medio de la función ```show()```.
-```scala
-dataInd.select("edad").summary().show()
-```
-Luego crearemos un nuevo DataFrame (dfEdadInd) mediante el método ```select()``` y a ésta le enviaremos solamente la columna ingreso_laboral y filtraremos aquellos en los no sea su valor nulo mediante un ```where()```.
+Primero crearemos un nuevo DataFrame (dfEdadInd) mediante el método ```select()```, que como su nombre lo indica, nos permite seleccionar columnas especificas de nuestro DataFrame, descartando así las demás; a ésta le enviaremos solamente la columna ingreso_laboral y filtraremos aquellos en los no sea su valor nulo mediante un ```where()```.
 ```scala
 val dfEdadInd = dataInd.select("edad").where($"edad".isNotNull)
 ```
@@ -216,4 +212,61 @@ Para esto haremos uso de criterios estadísticos, siendo los limites superior e 
 val inferiorS = avgS - 3 * stdDesvS
 val superiorS = avgS + 3 * stdDesvS
 ```
-Finalmente pasamos a crear nuestro DataFrame solamente con los outliers detectados, cabe recalcar que solo consideraremos los superiores, pues según los datos generados hasta aquí, el limite inferior es negativo, y ningún salario laboral se encuentra en ese rango. Para esto definimos un nuevo valor el cual será el resultado de, a nuestro DataFrame **data**, aplicarle un ```where()``` con la condición de que el ingreso laboral sea mayor al limite superior previamente calculado.
+Estas sentencias descritas de realizan para cada DataFrame de etnia.
+
+Finalmente pasamos a crear nuestro DataFrame solamente con los outliers detectados, cabe recalcar que solo consideraremos los superiores, pues según los datos generados hasta aquí, el limite inferior es negativo, y ningún salario laboral se encuentra en ese rango. Para esto definimos un nuevo valor el cual será el resultado de, a nuestro DataFrame **data4Etnias**, aplicarle un ```where()``` con las condiciones de que para cada etnia, se filtren solo  los valores de ingreso laboral que son mayores a su limite superior. 
+
+Este proceso lo hacemos mediante la concatenación de varias condiciones mediante el operador lógico "o"; estas condiciones serán que la etnia sea igual a la deseada, unidad con un "y" lógico a la condición de que el ingreso laboral sea mayor a su limite superior. 
+```scala
+val dataOutliersIngreso = data4Etnias.where(($"etnia" === "1 - Indígena" && $"ingreso_laboral" > superiorS) || ($"etnia" === "5 - Montubio" && $"ingreso_laboral" > superiorSMon) || ($"etnia" === "6 - Mestizo" && $"ingreso_laboral" > superiorSMes) || ($"etnia" === "7 - Blanco" && $"ingreso_laboral" > superiorSBla))
+```
+### Ingresos Laborales mínimos de los Outliers de ingreso laboral de cada etnia 
+Para esta sentencia usamos el mismo código de la consulta **Salarios mínimos de cada etnia (Global)**, pero ahora usando el DataFrame **dataOutliersIngreso**
+```scala
+display(dataOutliersIngreso.groupBy("etnia").agg(min("ingreso_laboral")as "Ingreso Laboral Minimo").sort("etnia"))
+```
+### Distribución según el grupo ocupación de cada etnia (Outliers Ingreso laboral)
+Para esta consulta usamos el mismo código de la consulta **Distribución de los Grupos de Ocupación según cada Etnia**, pero ahora usando el DataFrame **dataOutliersIngreso**
+```scala
+display(dataOutliersIngreso.groupBy($"grupo_ocupacion").pivot("etnia").count.sort("grupo_ocupacion"))
+```
+### Distribución según el nivel de instrucción de cada etnia (Outliers Ingreso laboral)
+Para esta consulta usamos el mismo código de la consulta **Distribución de los Niveles de Instrucción según cada Etnia**, pero ahora usando el DataFrame **dataOutliersIngreso**
+```scala
+display(dataOutliersIngreso.groupBy($"nivel_de_instruccion").pivot("etnia").count.sort("nivel_de_instruccion"))
+```
+### Distribución según la provincia de cada etnia (Outliers Ingreso laboral)
+Para esta consulta usaremos las mismas sentencias que las anteriores, pero le enviaremos a los métodos ```groupBy()``` y ```sort()``` el parámetro "nomProvincia" para obtener los resultados deseados.
+```scala
+display(dataOutliersIngreso.groupBy($"nomProvincia").pivot("etnia").count.sort("nomProvincia"))
+```
+## OUTLIERS EDAD
+Realizaremos aquí el mismo proceso que para los Outliers de la columna ingreso laboral, únicamente cambiaremos los nombres de los valores.Quedandonos en el caso de provincia de la siguiente manera 
+```scala
+val dfEdadInd = dataInd.select("edad").where($"edad".isNotNull)
+val avgE = dfEdadInd.select(mean("edad")).first()(0).asInstanceOf[Double]
+val stdDesvE = dfEdadInd.select(stddev("edad")).first()(0).asInstanceOf[Double]
+val inferiorE = avgE - 3 * stdDesvE
+val superiorE = avgE + 3 * stdDesvE
+```
+Este proceso se lo realiza para cada etnia independiente.
+
+Luego, de forma similar se realiza la creación de nuestro DataFrame con únicamente los Outliers Superiores, pues los limites inferiores siguen siendo negativos.
+```scala
+val dataOutliersEdad = data4Etnias.where(($"etnia" === "1 - Indígena" && $"edad" > superiorE) || ($"etnia" === "5 - Montubio" && $"edad" > superiorEMon) || ($"etnia" === "6 - Mestizo" && $"edad" > superiorEMes) || ($"etnia" === "7 - Blanco" && $"edad" > superiorEBla))
+```
+### Edad mínima de los outliers de cada etnia  
+Para esta sentencia usamos el mismo código de la consulta **Salarios mínimos de cada etnia (Global)**, pero ahora usando el DataFrame **dataOutliersEdad**
+```scala
+display(dataOutliersEdad.groupBy("etnia").agg(min("ingreso_laboral")as "Ingreso Laboral Minimo").sort("etnia"))
+```
+### Ingresos Laborales promedio de los Outliers de edad de cada etnia 
+Para esta sentencia usamos el mismo código de la consulta **Ingreso Laboral promedio de cada etnia (Global)**, pero ahora usando el DataFrame **dataOutliersEdad**
+```scala
+display(dataOutliersEdad.groupBy("etnia").agg(avg("ingreso_laboral")as "Ingreso Laboral Promedio").sort("etnia"))
+```
+### Distribución según el nivel de instrucción de cada etnia (Outliers Edad)
+Para esta consulta usamos el mismo código de la consulta **Distribución de los Niveles de Instrucción según cada Etnia**, pero ahora usando el DataFrame **dataOutliersEdad**
+```scala
+display(dataOutliersEdad.groupBy($"nivel_de_instruccion").pivot("etnia").count.sort("nivel_de_instruccion"))
+```

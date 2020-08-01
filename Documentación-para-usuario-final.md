@@ -114,7 +114,6 @@ En la etnia <b>MESTIZO</b> dentro el Sector Formal constan <b>249058</b>  person
 En cuanto a la etnia <b>INDÍGENA</b> en el <b>Sector Informal</b> se cuadriplica con respecto a la población que pertenece al <b>Sector Formal</b>.  
 </p>
 <br clear="left"> 
-
 <li type = square align = "center" ><b>ETNIAS MONTUBIO- BLANCO</b></li>
 <br/>
 <p align = "justify">
@@ -132,6 +131,29 @@ Por otra parte de acuerdo a la visualización gráfica  la etnia <b>BLANCO</b> E
 En el  nivel de instrucción <b>PRIMARIA</b> es donde se ubica más población en cada una de las 4 etnias analizadas, en la etnia <b>MESTIZA</b>  dado que es la etnia con más población en el nivel de instrucción <b>PRIMARIA</b> cuenta con <b>150377</b> que supera los <b>146663</b> que  tienen  un nivel de instrucción <b>SECUNDARIA</b> y aun mas al <b>SUPERIOR UNIVERSITARIO</b> con <b>100134</b>, nos da una noción del por que existen mas personas en el grupo de ocupación de trabajadores no calificados ya que la falta de un título académico  en muchos casos limita a las personas a exigir un trabajo estable.
 <br/>
 En  la etnia <b>INDÍGENA</b> la población de <b>29561</b> que tiene un nivel de instrucción <b>PRIMARIA</b>  es dos veces la población que tienen un nivel de instrucción <b>SECUNDARIA</b> y <b>9</b> veces más en cuanto al nivel <b>SUPERIOR UNIVERSITARIO</b> ya que en este nivel de instrucción la población <b>INDÍGENA<b> es de <b>2994</b>.
-
 </p> 
 
+<h2>¿QUE PORCENTAJE DE PERSONAS QUE TIENEN UN NIVEL DE INSTRUCCIÓN "SUPERIOR UNIVERSITARIO" GANAN MENOS QUE EL SALARIO BÁSICO?</h2>
+<p align = "justify"> 
+<img src="https://github.com/Shomira/Proyecto-PAvanzada/blob/master/img/DocumentacionUsuarioFinal/15_NivelInstruccionSuperiorUniverGananMenosdelBasico.PNG" align="left">  
+<br/>
+En la imagen se muestra 4 gráficas cada una representa a una etnia y los porcentaje son en base a toda la población de esa etnia.
+<br/>
+La <b>fracción azul</b> representa los datos nulos Se podría considerar o que no tienen trabajo o que están aún en proceso de formación académica  los nulos.
+
+<br/>
+La <b>fracción naranja</b> representa las personas que tienen un nivel de instrucción universitario 	y que su ingreso laboral es menor que el salario básico por el contrario.
+<br/>
+La <b><u>fracción verde</u></b> representa el porcentaje de la población que cuenta con un nivel de instrucción universitario y que su ingreso laboral es mayor que el salario básico, en cada una de las etnias vemos que el porcentaje es mayor al <b>50%</b> con esto podemos afirmar que las personas que cuentan con un nivel de instrucción universitario tienen <b><u>posibilidades de tener un sueldo mayor al salario básico</u></b>.
+ </p>
+<br clear="left"> 
+
+<h2>DISTRIBUCIÓN DE LAS RAMAS DE ACTIVIDAD SEGÚN CADA ETNIA</h2>
+<p align = "justify"> 
+<img src="https://github.com/Shomira/Proyecto-PAvanzada/blob/master/img/DocumentacionUsuarioFinal/16_1DistribucionRamasActividadMestizoIndigena.PNG" align="left">  
+<br/>
+Es importante evaluar que rama de actividad predomina en cada etnia, destacando que la rama de actividad <b>Agricultura</b> , es la rama que en cada etnia es a la que más población consta en esa rama, seguido del Comercio, Industrias, Transporte, Construcción y Administración.
+<p>
+<p align = "justify"> 
+<img src="https://github.com/Shomira/Proyecto-PAvanzada/blob/master/img/DocumentacionUsuarioFinal/16_1DistribucionRamasActividadBlancoMontubio.PNG" align="left"> 
+ </p>

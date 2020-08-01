@@ -1,8 +1,8 @@
-A continuación se explicará a detalle cada uno de los bloques de código utilizados para realiza el Análisis Exploratorio de Datos realizado en "DataBriks", y como pre-requisito se necesita haber subido el archivo CSV con los datos (Serán presentados en el mismo orden que en el código)
+A continuación se explicará a detalle cada uno de los bloques de código utilizados para realiza el Análisis Exploratorio de Datos realizado en "DataBriks", y como pre-requisito se necesita haber subido los archivos CSV con los datos (Serán presentados en el mismo orden que en el código)
 ### Esquema de definición de datos 
-Para la construcción de nuestro DataFrame, es necesario crear su estructura, para asegurar la consistencia de los datos que cargaremos con el tipo de dato que esperamos para trabajar, y de esta forma detectar inconsistencias desde el inicio.
+Para la construcción de nuestro DataFrame del CSV general, es necesario crear su estructura, para asegurar la consistencia de los datos que cargaremos con el tipo de dato que esperamos para trabajar, y de esta forma detectar inconsistencias desde el inicio.
 
-Para esto definiremos un valor llamado ```myDataSchem```, en el cual almacenaremos nuestro esquema; a  este lo definiremos mediante una clase llamada ```StructType```, que nos permite construir una estructura deseada; a esta le asignaremos como parámetro un objeto de tipo ```Array``` que contendrá campos ```StructField()``` con el nombre que le asignaremos a cada columna de nuestros dataset (permitiendonos luego acceder a este dato mediante su nombre) y el tipo de dato que éste deberá contener. Para una mejor comprensión, se lo puede comparar con el objeto ```Case Class``` de Scala
+Para esto definiremos un valor llamado ```myDataSchem```, en el cual almacenaremos nuestro esquema; a  este lo definiremos mediante una clase llamada ```StructType```, que nos permite construir una estructura deseada; a esta le asignaremos como parámetro un objeto de tipo ```Array``` que contendrá campos ```StructField()``` con el nombre que le asignaremos a cada columna de nuestros dataset (permitiéndonos luego acceder a este dato mediante su nombre) y el tipo de dato que éste deberá contener. Para una mejor comprensión, se lo puede comparar con el objeto ```Case Class``` de Scala
 
 ```scala
 val myDataSchem = StructType(
@@ -27,8 +27,8 @@ val myDataSchem = StructType(
   )
 );
 ```
-### Carga de datos 
-Empezaremos definiendo un valor ("data") en el que se almacenara el DataFrame con todos los datos. Para esto haremos uso de algunos métodos propios de Spark. 
+### Carga de datos (Data General)
+Empezaremos definiendo un valor ("data") en el que se almacenara el DataFrame con todos los datos generales. Para esto haremos uso de algunos métodos propios de Spark. 
 
 Primero usamos el comando ```spark.read``` que nos permitirá leer el archivo que deseamos cargar; luego estableceremos las configuraciones de lectura mediante el método ```option()```, en el cual pondremos como parámetro dichas configuraciones, como el delimitador que posee nuestro archivo y la restricción de que posee encabezado (esto para que no cargue la primera fila como elemento de nuestro DataFrame); por ultimo, usamos el método ```csv()```, pues es el tipo de archivo que utilizamos, y le mandamos como parámetro la dirección en DataBriks en la que se encuentra.
 ```scala
@@ -39,6 +39,8 @@ val data = spark
     .option("header","true")
     .csv("/FileStore/tables/Datos_ENEMDU_PEA_v2.csv")
 ```
+### Carga de datos (Provincias)
+Se realiza el mismo proceso que en el apartado anterior, pero con unas ligeras diferencias. Al ser distintos CSV, el que contiene las provincias posee otro delimitador, que es el ";"; y además, al ser pocos nuestros datos, no nos daremos el trabajo de crear un esquema para ellos, en su lugar simplemente usaremos un ```option()``` y le pasaremos como parámetro "inferSchema" y "true", lo que hará al gestor inferir los tipos de datos según crea conveniente (este proceso solo es recomendable cuando se confía en que los datos no tendrán ningún error o que haya la necesidad de definir un tipo de dato especial).
 ### Frecuencia de los datos según la Etnia
 Ahora que tenemos nuestro DataFrame con todos los datos, empezamos a realizar un análisis respecto a nuestra columna de interés, las etnias, calculando cuantas etnias existen en nuestros datos, y cual es la frecuencia con la que se presentan. 
 

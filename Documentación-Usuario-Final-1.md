@@ -143,7 +143,7 @@ Por otra parte de acuerdo a la visualización gráfica  la etnia <b>BLANCO</b> E
 <img src="https://github.com/Shomira/Proyecto-PAvanzada/blob/master/img/DocumentacionUsuarioFinal/14_Etnias%20Niveles%20de%20Instruccion.PNG" align="left">  
 En el  nivel de instrucción <b>PRIMARIA</b> es donde se ubica más población en cada una de las 4 etnias analizadas, en la etnia <b>MESTIZA</b>  dado que es la etnia con más población en el nivel de instrucción <b>PRIMARIA</b> cuenta con <b>150377</b> que supera los <b>146663</b> que  tienen  un nivel de instrucción <b>SECUNDARIA</b> y aun mas al <b>SUPERIOR UNIVERSITARIO</b> con <b>100134</b>, nos da una noción del por que existen mas personas en el grupo de ocupación de trabajadores no calificados ya que la falta de un título académico  en muchos casos limita a las personas a exigir un trabajo estable.
 <br/>
-En  la etnia <b>INDÍGENA</b> la población de <b>29561</b> que tiene un nivel de instrucción <b>PRIMARIA</b>  es dos veces la población que tienen un nivel de instrucción <b>SECUNDARIA</b> y <b>9</b> veces más en cuanto al nivel <b>SUPERIOR UNIVERSITARIO</b> ya que en este nivel de instrucción la población <b>INDÍGENA<b> es de <b>2994</b>.
+De estas etnias resalta sobretodo la  <b>MONTUBIO</b>, en la cual casi la mitad de su población total está ubicado en este nivel; siendo más del doble que aquellos ubicados en el segundo nivel mas frecuente (Secundaria).
 </p> 
 
 <h2>¿QUE PORCENTAJE DE PERSONAS QUE TIENEN UN NIVEL DE INSTRUCCIÓN "SUPERIOR UNIVERSITARIO" GANAN MENOS QUE EL SALARIO BÁSICO?</h2>
@@ -152,7 +152,7 @@ En  la etnia <b>INDÍGENA</b> la población de <b>29561</b> que tiene un nivel d
 <br/>
 En la imagen se muestra 4 gráficas cada una representa a una etnia y los porcentaje son en base a toda la población de esa etnia.
 <br/>
-La <b>fracción azul</b> representa los datos nulos Se podría considerar o que no tienen trabajo o que están aún en proceso de formación académica  los nulos.
+La <b>fracción azul</b> representa los datos nulos, es decir, que no ingresaron valor.
 
 <br/>
 La <b>fracción naranja</b> representa las personas que tienen un nivel de instrucción universitario 	y que su ingreso laboral es menor que el salario básico por el contrario.

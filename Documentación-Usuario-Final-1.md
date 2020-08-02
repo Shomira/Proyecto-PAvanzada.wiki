@@ -93,7 +93,7 @@ Como resultados se tiene que en las 4 etnias el sector que destaca es el sector 
 
 <h2>DISTRIBUCIÓN DE LOS GRUPOS DE OCUPACIÓN SEGÚN CADA ETNIA</h2>
 <p align = "justify"> 
-<img src="https://github.com/Shomira/Proyecto-PAvanzada/blob/master/img/DocumentacionUsuarioFinal/10_EtniasGrupoocupacion.PNG" align="left">  
+<img src="https://github.com/Shomira/Proyecto-PAvanzada/blob/master/img/DocumentacionUsuarioFinal/GRUPOSOCUPACIONPRINCIPAL.PNG" align="left">  
 <br/>
 Como un campo dentro de la encuesta se encuentra el <b>grupo de ocupación</b> al que pertenece cada encuestado, una gráfica representan a una etnia con el porcentaje de personas que pertenecen a esos grupos y de forma muy evidente destaca el grupo de ocupación de <b>Trabajadores no calificados, ocupaciones elementales</b> y vemos a las etnias <b>INDÍGENA</b> con <b>43%</b>  y <b>MONTUBIO</b> con <b>27%</b>, las otras etnias están entre 20% y 18%, es decir la mayoría de la población pertenece a este grupo, por tanto es importante tomar en cuenta que, es un grupo que generalmente realiza tareas sencillas y rutinarias que requieren principalmente la utilización de herramientas manuales, no requiere de una formación académica o formal, muchas veces requiere es de experiencia y algunas habilidades y aptitudes.  
 <br/>
@@ -177,7 +177,7 @@ Es importante evaluar que rama de actividad predomina en cada etnia, destacando 
 <br clear="left"> 
 <h2>DISTRIBUCIÓN DE PERSONAS EN CADA RAMA DE ACTIVIDAD DE AQUELLOS UBICADOS EN EL SECTOR INFORMAL SEGÚN CADA ETNIA</h2>
 <p align = "justify"> 
-<img src="https://github.com/Shomira/Proyecto-PAvanzada/blob/master/img/DocumentacionUsuarioFinal/16_EtniasDistribucionRamas_Actividad.PNG" align="left">  
+<img src="https://github.com/Shomira/Proyecto-PAvanzada/blob/master/img/DocumentacionUsuarioFinal/EtniasGrupodeOcupacion.jpeg" align="left">  
 <br/>
 Al haber evaluado anteriormente que el número de personas que pertenecen a un sector informal es muy elevado y en el caso en particular en la etnia <b>MONTUBIO</b> se duplicaba la población que pertenece al <b>sector Informal</b> con respecto a la del <b>sector formal</b> y en la  <b>INDÍGENA</b> la población que pertenece al <b>sector Informal</b> es cuatro veces mas que la que pertenece al <b>sector Formal</b>, es por eso que se ha buscado a que rama de actividad pertenece la población que consta en el <b>sector Informal</b>.
 <br/>

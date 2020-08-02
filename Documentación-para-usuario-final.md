@@ -183,7 +183,7 @@ Las gráficas muestra, los datos de las Ramas de actividades  a las que pertenec
 <li type = square >Construcción</li>
 <br/>
 <b><li type = square align = "center" >ETNIAS MESTIZO - INDÍGENA</li></b>
-<img src="https://github.com/Shomira/Proyecto-PAvanzada/blob/master/img/DocumentacionUsuarioFinal/18_1EtniasRamaActividadInstruccionPrimariaMestizoIndigena.PNG" align="left">
+<img src="https://github.com/Shomira/Proyecto-PAvanzada/blob/master/img/DocumentacionUsuarioFinal/18_1EtniasRamaActividadInstruccionPrimariaMestizoIndigena.PNG" align="center">
 <br/>
 <li type = square >Agricultura, ganadería caza y silvicultura y pesca</li>
  La etnia <b>Mestizo<b/> con <b>62320</b> y la etnia <b>Indígena</b> con <b>20723</b> personas en la rama de actividad 
@@ -198,7 +198,7 @@ La etnia <b>Mestizo</b> con una población de <b>22626</b> y la  etnia <b>Indíg
 <p>
 <p align = "justify"> 
 <li type = square align = "center" ><b>ETNIAS MONTUBIO- BLANCO</b></li>   
-<img src="https://github.com/Shomira/Proyecto-PAvanzada/blob/master/img/DocumentacionUsuarioFinal/18_2EtniasRamaActividadInstruccionPrimariaMontubioBlanco.PNG" align="left"> 
+<img src="https://github.com/Shomira/Proyecto-PAvanzada/blob/master/img/DocumentacionUsuarioFinal/18_2EtniasRamaActividadInstruccionPrimariaMontubioBlanco.PNG" align="center"> 
 Para esta Grafica, al ser las dos etnias de población un poco más pequeña e incluso la escala que representa el número de personas es menor. Dentro de las ramas de actividad, las que resaltan son:
 <br/>
 <li type = square >Agricultura, ganadería caza y silvicultura y pesca</li>

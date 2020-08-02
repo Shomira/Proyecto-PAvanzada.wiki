@@ -87,7 +87,7 @@ Tomando en cuenta que estamos hablando de un conjunto de personas que la edad m�
 <br/>
 Y en la etnia <b>Indígena</b> tenemos que el promedio es de <b>45 $</b>, y el ingreso mas alto que esta en la etnia <b>Montubio</b> es, <b>381 $</b>.
 <br/>
-Se afirma que las personas que trabajan y que su edad esta entre los <b>87</b> y <b>96</b> años han llegado a ganar un sueldo menor que el salario básico, o peor aun ni la cuarta parte del mismo.
+Se sabe que las personas consideradas aquí tienen mínimo 87 años, y  han llegado a ganar un sueldo mucho menor que el salario básico, llegando a no ser ni la cuarta parte del mismo.
 </p>
 <br clear="left"> 
 <p align = "center">

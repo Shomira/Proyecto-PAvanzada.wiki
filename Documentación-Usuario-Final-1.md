@@ -78,6 +78,19 @@ Para el análisis se ha considerado que el Ingreso laboral mínimo es $400, la g
 La partición azul representa el porcentaje de nulos que se ha encontrado, la de color naranja el porcentaje de personas que su ingreso laboral es menor al básico, finalmente  la partición de color verde son las que su salario no es menor al básico.  
 Es evidente que el porcentaje tan elevado de personas que gana menos que el salario Básico, aun mas en la etnia <b>MONTUBIO</b> mas de la mitad de su población tiene un Salario menor al Básico. 
 </p >
+
+
+<h2>SECTOR EN EL QUE SE UBICAN LAS PERSONAS QUE TIENEN UN INGRESO LABORAL DE 0</h2>
+<p align = "justify">  
+La gráfica muestra por cada etnia un numero de personas que pertenecen a dicho sector y que su ingreso laboral es nulo , 
+las primeras barras de la izquierda que no tiene un nombre que la identifique representa las personas que tienen como ingreso laboral 0 y en sector no pertenecen a ninguno.
+<br/>
+<img src="https://github.com/Shomira/Proyecto-PAvanzada/blob/master/img/DocumentacionUsuarioFinal/SectorizacionIngresoLaboral00.PNG" align="left">  
+<br/>
+Como resultados se tiene que en las 4 etnias el sector que destaca es el sector Informal, teniendo la etnia <b>Mestizo</b> con <b>3887</b>, <b>Indígena</b> con <b>930</b>, superando el numero de personas que pertenecen al Sector Formal, de la misma manera en la etnias restantes.
+</p>
+<br clear="left"> 
+
 <h2>DISTRIBUCIÓN DE LOS GRUPOS DE OCUPACIÓN SEGÚN CADA ETNIA</h2>
 <p align = "justify"> 
 <img src="https://github.com/Shomira/Proyecto-PAvanzada/blob/master/img/DocumentacionUsuarioFinal/10_EtniasGrupoocupacion.PNG" align="left">  

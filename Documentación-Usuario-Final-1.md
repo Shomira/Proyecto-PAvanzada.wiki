@@ -14,10 +14,6 @@ Dentro de los datos  de cada uno de los encuestados están :
 Para realizar un mejor análisis se eligió las cuatro  etnias que mas han participado en la encuesta como se puede observar en la gráfica y de una manera mas especifica la etnia Mestizos con <b>491923</b>, etnia Indígena con <b>75499</b>, etnia Montubio con <b>23247</b> y la entia Blanco con <b>9209</b>
 </p>
 <br clear="left"> 
- <h3>FRECUENCIA DE DATOS EN LAS 4 ETNIAS PRINCIPALES<h3>
-<p>
-<img src="https://github.com/Shomira/Proyecto-PAvanzada/blob/master/img/DocumentacionUsuarioFinal/2_4EtniasNumero.PNG" align = "center">  
-</p>
 <h1 align = "center">ANÁLISIS EXPLORATORIO DE DATOS</h1>
 <br clear="left">  
 <h2>INGRESO LABORAL MÁXIMO DE CADA ETNIA (GLOBAL 2014-2019)</h2>

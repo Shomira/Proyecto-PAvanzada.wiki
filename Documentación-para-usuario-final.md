@@ -150,19 +150,64 @@ La <b><u>fracción verde</u></b> representa el porcentaje de la población que c
 
 <h2>DISTRIBUCIÓN DE LAS RAMAS DE ACTIVIDAD SEGÚN CADA ETNIA</h2>
 <p align = "justify"> 
+<li type = square align = "center" ><b>ETNIAS MESTIZO- INDIGENA</b></li>   
 <img src="https://github.com/Shomira/Proyecto-PAvanzada/blob/master/img/DocumentacionUsuarioFinal/16_1DistribucionRamasActividadMestizoIndigena.PNG" align="left">  
 <br/>
 Es importante evaluar que rama de actividad predomina en cada etnia, destacando que la rama de actividad <b>Agricultura</b> , es la rama que en cada etnia es a la que más población consta en esa rama, seguido del Comercio, Industrias, Transporte, Construcción y Administración.
+<br clear="left"> 
 <p>
 <p align = "justify"> 
+<li type = square align = "center" ><b>ETNIAS MONTUBIO- BLANCO</b></li>   
 <img src="https://github.com/Shomira/Proyecto-PAvanzada/blob/master/img/DocumentacionUsuarioFinal/16_1DistribucionRamasActividadBlancoMontubio.PNG" align="left"> 
  </p>
 
-
+<br clear="left"> 
 <h2>DISTRIBUCIÓN DE PERSONAS EN CADA RAMA DE ACTIVIDAD DE AQUELLOS UBICADOS EN EL SECTOR INFORMAL SEGÚN CADA ETNIA</h2>
 <p align = "justify"> 
 <img src="https://github.com/Shomira/Proyecto-PAvanzada/blob/master/img/DocumentacionUsuarioFinal/16_EtniasDistribucionRamas_Actividad.PNG" align="left">  
 <br/>
-Al haber evaluado anteriormente que el número de personas que pertenecen a un sector informar es muy elevado y en el caso en particular en la etnia <b>MONTUBIO</b> se duplicaba la población que pertenece al <b>sector Informal</b> con respecto a la del <b>sector formal</b> y en la  <b>INDÍGENA<b> la población que pertenece al <b><sector Informal</b> es cuatro veces mas que la que pertenece al <b>sector Formal</b>, es por eso que se ha buscado a que rama de actividad pertenece la población que consta en el <b>sector Informal</b>. Quedándonos en el orden anteriormente especificado, la mayor cantidad de población se dedica a la <b>Agricultura, Comercio,  Construcción</b>
+Al haber evaluado anteriormente que el número de personas que pertenecen a un sector informal es muy elevado y en el caso en particular en la etnia <b>MONTUBIO</b> se duplicaba la población que pertenece al <b>sector Informal</b> con respecto a la del <b>sector formal</b> y en la  <b>INDÍGENA</b> la población que pertenece al <b>sector Informal</b> es cuatro veces mas que la que pertenece al <b>sector Formal</b>, es por eso que se ha buscado a que rama de actividad pertenece la población que consta en el <b>sector Informal</b>.
+<br/>
+Quedándonos en el orden anteriormente especificado, la mayor cantidad de población se dedica a la <b>Agricultura, Comercio,  Construcción</b>
 <p>
 
+
+<br clear="left"> 
+<h2>DISTRIBUCIÓN DE PERSONAS EN CADA RAMA DE ACTIVIDAD QUE TENGAN UN NIVEL DE INSTRUCCIÓN PRIMARIA SEGÚN CADA ETNIA</h2>
+<p align = "justify">   
+Las gráficas muestra, los datos de las Ramas de actividades  a las que pertenece  la población de las etnias que tiene un nivel de instrucción <b>Primaria</b>, es importante enfocarse en las ramas de actividad que más sobresalen en las 4 etnias estas ramas son: 
+<br/>
+<li type = square >Agricultura, ganadería caza y silvicultura y pesca</li>
+<li type = square >Industrias manufactureras</li>
+<li type = square >Comercio, reparación vehículos</li>
+<li type = square >Construcción</li>
+<br/>
+<b><li type = square align = "center" >ETNIAS MESTIZO - INDÍGENA</li></b>
+<img src="https://github.com/Shomira/Proyecto-PAvanzada/blob/master/img/DocumentacionUsuarioFinal/18_1EtniasRamaActividadInstruccionPrimariaMestizoIndigena.PNG" align="left">
+<br/>
+<li type = square >Agricultura, ganadería caza y silvicultura y pesca</li>
+ La etnia <b>Mestizo<b/> con <b>62320</b> y la etnia <b>Indígena</b> con <b>20723</b> personas en la rama de actividad 
+<li type = square >Industrias manufactureras</li>
+La etnia <b>Mestizo</b> con <b>14409</b> y <b>Indígenas</b> con <b>1394</b>
+<li type = square >Comercio, reparación vehículos</li>
+La etnia <b>Mestizo</b> con una población de <b>22626</b> y la  etnia <b>Indígena</b> con una población de <b>2280</b>.
+<li type = square >Construcción</li>
+<b>Mestizos</b> con <b>11175</b> e <b>Indígenas</b> con <b>2491</b>
+<p>
+<br clear="left"> 
+<p>
+<p align = "justify"> 
+<li type = square align = "center" ><b>ETNIAS MONTUBIO- BLANCO</b></li>   
+<img src="https://github.com/Shomira/Proyecto-PAvanzada/blob/master/img/DocumentacionUsuarioFinal/18_2EtniasRamaActividadInstruccionPrimariaMontubioBlanco.PNG" align="left"> 
+Para esta Grafica, al ser las dos etnias de población un poco más pequeña e incluso la escala que representa el número de personas es menor. Dentro de las ramas de actividad, las que resaltan son:
+<br/>
+<li type = square >Agricultura, ganadería caza y silvicultura y pesca</li>
+ La etnia <b>Montubio<b/> con <b>7951</b> y la etnia <b>Blanco</b> con <b>1287 </b>
+<li type = square >Comercio, reparación vehículos</li>
+La etnia <b>Montubio</b> con una población de <b>922</b> y la  etnia <b>Blanco</b> con una población de  <b>455</b>.
+<li type = square >Industrias manufactureras</li>
+La etnia <b>Montubio</b> con <b>463</b> y la etnia <b>Blanco</b> con <b>208</b>
+
+<li type = square >Construcción</li>
+<b>Montubio</b> con <b>359</b> y <b>Blancos</b> con <b>141</b>
+ </p>

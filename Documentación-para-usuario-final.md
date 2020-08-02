@@ -135,7 +135,7 @@ En  la etnia <b>INDÍGENA</b> la población de <b>29561</b> que tiene un nivel d
 
 <h2>¿QUE PORCENTAJE DE PERSONAS QUE TIENEN UN NIVEL DE INSTRUCCIÓN "SUPERIOR UNIVERSITARIO" GANAN MENOS QUE EL SALARIO BÁSICO?</h2>
 <p align = "justify"> 
-<img src="https://github.com/Shomira/Proyecto-PAvanzada/blob/master/img/DocumentacionUsuarioFinal/15_NivelInstruccionSuperiorUniverGananMenosdelBasico.PNG" align="left">  
+<img src="https://github.com/Shomira/Proyecto-PAvanzada/blob/master/img/DocumentacionUsuarioFinal/15_NivelInstruccionSuperiorUniverGananMenosdelBasico.PNG" align="center">  
 <br/>
 En la imagen se muestra 4 gráficas cada una representa a una etnia y los porcentaje son en base a toda la población de esa etnia.
 <br/>

@@ -185,13 +185,14 @@ Las gráficas muestra, los datos de las Ramas de actividades  a las que pertenec
 <b><li type = square align = "center" >ETNIAS MESTIZO - INDÍGENA</li></b>
 <img src="https://github.com/Shomira/Proyecto-PAvanzada/blob/master/img/DocumentacionUsuarioFinal/18_1EtniasRamaActividadInstruccionPrimariaMestizoIndigena.PNG" align="center">
 <br/>
-<li type = square >Agricultura, ganadería caza y silvicultura y pesca</li>
- La etnia <b>Mestizo<b/> con <b>62320</b> y la etnia <b>Indígena</b> con <b>20723</b> personas en la rama de actividad 
-<li type = square >Industrias manufactureras</li>
+<br clear="left"> 
+<li type = square ><b>Agricultura, ganadería caza y silvicultura y pesca</b></li>
+ La etnia <b>Mestizo</b> con <b>62320</b> y la etnia <b>Indígena</b> con <b>20723</b> personas en la rama de actividad 
+<li type = square ><b>Industrias manufactureras</b></li>
 La etnia <b>Mestizo</b> con <b>14409</b> y <b>Indígenas</b> con <b>1394</b>
-<li type = square >Comercio, reparación vehículos</li>
+<li type = square ><b>Comercio, reparación vehículos</b></li>
 La etnia <b>Mestizo</b> con una población de <b>22626</b> y la  etnia <b>Indígena</b> con una población de <b>2280</b>.
-<li type = square >Construcción</li>
+<li type = square ><b>Construcción</b></li>
 <b>Mestizos</b> con <b>11175</b> e <b>Indígenas</b> con <b>2491</b>
 <p>
 <br clear="left"> 
@@ -199,15 +200,88 @@ La etnia <b>Mestizo</b> con una población de <b>22626</b> y la  etnia <b>Indíg
 <p align = "justify"> 
 <li type = square align = "center" ><b>ETNIAS MONTUBIO- BLANCO</b></li>   
 <img src="https://github.com/Shomira/Proyecto-PAvanzada/blob/master/img/DocumentacionUsuarioFinal/18_2EtniasRamaActividadInstruccionPrimariaMontubioBlanco.PNG" align="center"> 
+<br/>
+<br clear="left"> 
 Para esta Grafica, al ser las dos etnias de población un poco más pequeña e incluso la escala que representa el número de personas es menor. Dentro de las ramas de actividad, las que resaltan son:
 <br/>
-<li type = square >Agricultura, ganadería caza y silvicultura y pesca</li>
- La etnia <b>Montubio<b/> con <b>7951</b> y la etnia <b>Blanco</b> con <b>1287 </b>
-<li type = square >Comercio, reparación vehículos</li>
+<br clear="left"> 
+<li type = square ><b>Agricultura, ganadería caza y silvicultura y pesca</b></li>
+ La etnia <b>Montubio</b> con <b>7951</b> y la etnia <b>Blanco</b> con <b>1287 </b>
+<li type = square ><b>Comercio, reparación vehículos</b></li>
 La etnia <b>Montubio</b> con una población de <b>922</b> y la  etnia <b>Blanco</b> con una población de  <b>455</b>.
-<li type = square >Industrias manufactureras</li>
+<li type = square ><b>Industrias manufactureras</b></li>
 La etnia <b>Montubio</b> con <b>463</b> y la etnia <b>Blanco</b> con <b>208</b>
 
-<li type = square >Construcción</li>
+<li type = square ><b>Construcción</b></li>
 <b>Montubio</b> con <b>359</b> y <b>Blancos</b> con <b>141</b>
  </p>
+<br clear="left"> 
+
+<h2>DISTRIBUCIÓN DE PERSONAS EN CADA RAMA DE ACTIVIDAD QUE TENGAN UN NIVEL DE INSTRUCCIÓN SECUNDARIA SEGÚN CADA ETNIA.</h2>
+<p>
+<p align = "justify"> 
+Al realizar una  comparación con  el análisis de las personas que tienen un nivel de instrucción primaria a que rama de actividad pertenecen, la siguiente grafica nos muestra las ramas de actividad en las que se ubica la población de  las etnias <b>Mestizo e Indígenas</b> que su nivel de instrucción es secundaria.
+<br/>
+<li type = square align = "center" ><b>ETNIAS MESTIZO - INDIGENAS</b></li>   
+<img src="https://github.com/Shomira/Proyecto-PAvanzada/blob/master/img/DocumentacionUsuarioFinal/19_2RamaActividadInstruccionSecundariaMestizoIndigena.PNG" align="center"> 
+<br/>
+<br clear="left"> 
+En comparación con la población que tiene nivel de instrucción primaria, se ha podido destacar lo siguiente dentro de cada rama de actividad analizada anteriormente:
+<br/>
+<br clear="left"> 
+<li type = square ><b>Agricultura, ganadería caza y silvicultura y pesca</b></li>
+Dentro de esta rama, la etnia Mestizo bajo notablemente, cerca de tres veces menos  su valor anterior, alcanzando a <b>21764</b> personas,
+<br/>
+En  la etnia <b>Indígena</b> con <b>7747</b>, ni siquiera se acerca a la mitad  de la población anterior, entonces  las personas que tenían un nivel de instrucción primaria se ubican en este rama de actividad, sin embargo personas con un nivel de instrucción secundaria ya no optan por esta rama. Dado que el numero de personas bajo en esta rama, es lógico que prioricen las otras ramas.
+
+<li type = square ><b>Comercio, reparación vehículos</b></li>
+La  etnia <b>Mestizo</b> con una población de <b>32932</b> y la  etnia <b>Indígena</b> con una población de <b>1251</b>.
+<li type = square ><b>Industrias manufactureras</b></li>
+Donde la etnia <b>Mestizo</b> cuenta con una población de <b>20342</b> cerca de <b>6000</b> más en comparación con las personas que tienen un nivel de instrucción <b>primaria</b>.
+ </p>
+<br clear="left"> 
+<br clear="center"> 
+<p>
+<p align = "justify"> 
+<li type = square align = "center" ><b>ETNIAS MONTUBIO- BLANCO</b></li>   
+<img src="https://github.com/Shomira/Proyecto-PAvanzada/blob/master/img/DocumentacionUsuarioFinal/19_3RamaActividadInstruccionSecundariaMontubioBlanco.PNG" align="center"> 
+<br/>
+<br clear="left"> 
+Se tomara en cuenta el análisis previamente realizado donde la población tenía un  nivel de instrucción primaria, a continuación se muestra los resultados de la población que cuenta con un nivel de instrucción <b>secundaria</b> ,  las rama que resalta diferencia es:
+<br/>
+<br clear="left"> 
+<li type = square ><b>Agricultura, ganadería caza y silvicultura y pesca</b></li>
+La etnia <b>Montubio</b> con <b>1918</b> y Blanco con 364 , dados estos resultados de igual forma se puede deducir que; las personas que cuentan con un nivel de instrucción secundaria optan por otras ramas de actividad.
+ </p>
+<br clear="left"> 
+
+<h2>NÚMERO DE MUJERES POR CADA AÑO Y POR ETNIA QUE PERTENECIERON A LA RAMA DE ACTIVIDAD  AGRICULTURA, GANADERÍA CAZA Y SILVICULTURA Y PESCA</h2>
+<h3>	ANALISIS PARTICULAR </h3>
+<p>
+<p align = "justify"> 
+Para realizar el análisis de igual forma se a realizado por cada dos etnias, la gráfica la cual esta a una escala de 10000 en el eje Y, en el eje X los años desde 2015-2019.
+<br/>
+<li type = square align = "center" ><b>ETNIAS MESTIZO - INDIGENAS</b></li>   
+<img src="https://github.com/Shomira/Proyecto-PAvanzada/blob/master/img/DocumentacionUsuarioFinal/22_MujeresEnAgriculturaDeacuerdoAniosMestizoIndigena.PNG" align="center"> 
+<br/>
+<br clear="left"> 
+En la etnia <b>Mestizo</b>, es claro darse cuenta que la población de mujeres que pertenecen a esta rama no supera los 10000 en los rangos de años y su población mas baja está en el año 2016 con 8000.
+<br/>
+En la etnia <b>Indígena</b>, se ve que la población de mujeres en los años 2018 y 2019 se acercaban a los 4000, cerca de la mitad de la población de mujeres que pertenecía a esta rama  en los años anteriores .
+ </p>
+<br clear="left"> 
+
+<p align = "justify"> 
+<li type = square align = "center" ><b>ETNIAS MONTUBIO- BLANCO</b></li>   
+<img src="https://github.com/Shomira/Proyecto-PAvanzada/blob/master/img/DocumentacionUsuarioFinal/22_MujeresEnAgriculturaDeacuerdoAniosMontubioBlanco.PNG" align="center"> 
+<br/>
+<br clear="left"> 
+La gráfica es muy descriptiva, dado que se muestra que la población de mujeres Montubias que pertenece a la rama de <b>Agricultura, ganadería caza y silvicultura y pesca</b>, la población del año <b>2019</b>es  tres veces la población del año <b>2015</b>.
+<br/>
+En la etnia Blanco su cambio no es tan relevante la población de mujeres que pertenece a la rama de <b>Agricultura, ganadería caza y silvicultura y pesca</b> no supera los <b>200</b>.
+<br/>
+ </p>
+<h3>	ANÁLISIS GENERAL </h3>
+<p align = "justify">
+Es notable que la etnia <b>MESTIZO</b>, tiene a población más alta de mujeres que pertenece a la rama de <b>Agricultura, ganadería caza y silvicultura y pesca</b>, por el contrario la etnia <b>Blanco</b> es que menor población de mujeres se ubica en esta rama de <b>Agricultura, ganadería caza y silvicultura y pesca</b>.
+</p>

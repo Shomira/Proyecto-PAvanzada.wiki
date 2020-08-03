@@ -329,3 +329,7 @@ WHERE (nomProvincia == "PICHINCHA" OR nomProvincia == "GUAYAS") AND nivel_de_ins
 GROUP BY grupo_ocupacion
 ORDER BY count(*); 
 ```
+## Trabajando con Zeppelin
+Para este análisis exploratorio de datos, cabe destacar que se puede realizar en otra herramienta como **Zeppelin**, que se la puede recomendar para usuarios Linux ya que su instalación es facil y nada compleja con respecto al SO Windows.
+
+El análisis que se ha hecho, todas las consultas también son ejecutables en la herramienta zeppelin. Únicamente cambia la función de visualización, a cada consulta de la herramienta **Databricks**; pues se reemplaza la función ```display()```por la función ```z.show()```

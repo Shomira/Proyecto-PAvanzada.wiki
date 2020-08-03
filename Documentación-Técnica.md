@@ -59,6 +59,22 @@ val dataCant = spark
     .option("inferSchema", "true")
     .csv("/FileStore/tables/Cantones.csv")
 ```
+### Construcción de nuestro DataFrame Final
+Para este proceso haremos uso de una función muy útil que es ```join()```. Esta función nos permite  unir columnas de 2 DataFrames mientras tengan una columna en común, claramente estos se unirán en un nuevo DataFrame que debemos definir. 
+
+Nosotros ahora contamos con 3 DataFrames, por lo cual primero pasaremos a unir, el general y el de provincias. Aquí tenemos un caso especial y muy conveniente, la columna por la que queremos unirlos tiene el mismo nombre. Esto nos ahorra las cosas, pues nuestro método simplemente deberá aplicarle a un DataFrame, le mandaremos como parámetro el DataFrame a unir y la columna por la cual queremos unirlos; al aplicarlos de esta manera la columna a unir será un vinculo, para que todos los datos del segundo DataFrame se ubiquen en el primero.
+```scala
+val innerProvince = data.join(dataProv, "provincia")
+```
+Ahora realizamos el mismo procedimiento con el otro DataFrame que falta, pero aquí tenemos una diferencia, las columnas a unir no tienen el mismo nombre. Para esto simplemente debemos enviarle una condición como segundo parámetro, de que se una cuando el valor de la columna del primer DataFrame y el del segundo sean iguales.
+```scala
+val dataProvCantones = innerProvince.join(dataCant, innerProvince("canton") === dataCant("codigoCanton"))
+```
+Finalmente, procedemos a eliminar columnas que ya no son de nuestro interés, es decir, aquellas que nos sirvieron para unir nuestros datos. Esta sentencia la hacemos mediante la función ```drop()```, a la cual simplemente le enviamos como parámetros las columnas que se desean eliminar, y el DataFrame resultante lo almacenamos en un valor
+```scala
+val dataProvCant = dataProvCantones.drop("provincia", "canton", "codigoCanton")
+```
+
 ### Frecuencia de los datos según la Etnia
 Ahora que tenemos nuestro DataFrame con todos los datos, empezamos a realizar un análisis respecto a nuestra columna de interés, las etnias, calculando cuantas etnias existen en nuestros datos, y cual es la frecuencia con la que se presentan. 
 
@@ -73,22 +89,22 @@ Para realizar nuestro análisis deseado usaremos el método ```groupBy()``` envi
 
 Ahora que tenemos nuestros datos ordenados según las frecuencias de las etnias de manera descendente procedemos a realizar una visualización.Para esto haremos uso de la función ```display()```, que permite visualizar un DataFrame tanto en formato de tablas como mediante gráficas estadísticas. Aquí enviaremos como parámetro el código descrito anteriormente dado que nos lanza un DataFrame.
 ```scala
-display(data.groupBy("etnia").count.sort(desc("count")))
+display(dataProvCant.groupBy("etnia").count.sort(desc("count")))
 ```
 ### Definición de DataFrames de interés
 Al tener una cantidad de datos considerablemente grande, procederemos a extraer varios DataFrame que contengan solo porciones de los datos que son de interés para este análisis, con el fin de optimizar los procesos al trabajar con una menor densidad de datos.
 
 Para extraerlos haremos uso del método ```where()```, que sirve para filtrar aquellos datos de una columna determinada que cumplan una condición establecida.
 
-En este análisis crearemos 5 DataFrames, que corresponderán a datos específicos de las etnias Mestizo, Indígena, Montubio, Blanco y una que contendrá los datos de las 4 etnias juntas. Utilizaremos el método ```where()``` en nuestro **data**, y filtraremos según la condición de que la fila tenga como "etnia" a la Mestiza; en este filtro de debe anteponer ```$``` a la columna que se desea comparar, el cual convierte a nuestro dato de etnia en un objeto, permitiendo que sea comparado mediante operadores lógicos (el operador lógico de igualdad en Spark es un triple igual ```===```; y el ***o*** lógico es ```||```).
+En este análisis crearemos 5 DataFrames, que corresponderán a datos específicos de las etnias Mestizo, Indígena, Montubio, Blanco y una que contendrá los datos de las 4 etnias juntas. Utilizaremos el método ```where()``` en nuestro **dataProvCant**, y filtraremos según la condición de que la fila tenga como "etnia" a la Mestiza; en este filtro de debe anteponer ```$``` a la columna que se desea comparar, el cual convierte a nuestro dato de etnia en un objeto, permitiendo que sea comparado mediante operadores lógicos (el operador lógico de igualdad en Spark es un triple igual ```===```; y el ***o*** lógico es ```||```).
 Crearemos un valor para cada DataFrame que deseamos crear, con los datos de las etnias de interés, que para el ultimo serán las 4 etnias juntas, concatenando las condiciones del ```where()``` de las anteriores sentencias mediante un "o".
 ```scala
-val dataInd = data.where($"etnia" === "1 - Indígena")
-val dataMon = data.where($"etnia" === "5 - Montubio")
-val dataMes = data.where($"etnia" === "6 - Mestizo")
-val dataBla = data.where($"etnia" === "7 - Blanco")
+val dataInd = dataProvCant.where($"etnia" === "1 - Indígena")
+val dataMon = dataProvCant.where($"etnia" === "5 - Montubio")
+val dataMes = dataProvCant.where($"etnia" === "6 - Mestizo")
+val dataBla = dataProvCant.where($"etnia" === "7 - Blanco")
 
-val data4Etnias = data.where($"etnia" === "1 - Indígena" || $"etnia" === "5 - Montubio" || $"etnia" === "6 - Mestizo" || $"etnia" === "7 - Blanco") 
+val data4Etnias = dataProvCant.where($"etnia" === "1 - Indígena" || $"etnia" === "5 - Montubio" || $"etnia" === "6 - Mestizo" || $"etnia" === "7 - Blanco") 
 ```
 ### Salarios máximos de cada etnia (Global)
 Para esta consulta y aprovechando los DataFrame creados anteriormente, haremos uso de ***data4Etnias*** y aplicaremos un ```groupBy()``` según la columna etnia como lo hicimos en una consulta anterior. A continuación aplicaremos otra función de agregación, ```max()``` que sirve para sacar el dato máximo de un conjunto de filas y le mandaremos como parámetro el ingreso_laboral. Esta función la aplicaremos dentro de un método llamado ```agg()```, el cual nos permite añadir una columna según las sentencias ubicadas como parámetros; usamos este método para definir un alias, es decir un nuevo titulo para la columna agregada, esto se lo hace por medio de un "as" seguido del nombre que le queremos poner a nuestra columna entre comillas.
@@ -184,8 +200,15 @@ display(data4Etnias.filter($"nivel_de_instruccion" === "04 - Primaria").groupBy(
 ```
 ### Distribución de personas en cada rama de actividad que tengan un nivel de instrucción secundaria según cada etnia
 Procedemos igual que en la consulta anterior, con la diferencia en el ```filter()``` se aplicará la condición de que el nivel de instrucción de cada fila sea secundaria.
- ```scala
+```scala
 display(data4Etnias.filter($"nivel_de_instruccion" === "06 - Secundaria").groupBy($"rama_actividad").pivot($"etnia").count.orderBy("rama_actividad"))
+```
+### Numero de mujeres por cada año y por etnia que pertenecieron a la rama_actividad Agricultura, ganadería caza y silvicultura y pesca
+Para esta consulta le aplicamos a nuestro **data4Etnias** un ```filter()``` con las condiciones que sea igual a la rama actividad deseada y que el género sea igual a **2 - Mujer**; ambas condiciones concatenadas por un "y" lógico ```&&```.
+
+Luego procedemos a agrupar mediante un ```groupBy()``` según el año, y aplicamos un ```pivot()``` por etnia. Finalmente ordenamos por medio de un ```sort()``` según el año; y todo esto lo ubicamos dentro de un ```display()``` para su visualización.
+```scala
+display(data4Etnias.filter($"rama_actividad" === "01 - A. Agricultura, ganadería caza y silvicultura y pesca" && $"genero" === "2 - Mujer").groupBy($"anio").pivot($"etnia").count.sort("anio"))
 ```
 ## OUTLIERS INGRESO LABORAL
 Para este apartado, realizaremos el mismo proceso por separado para cada etnia de interés utilizando los DataFrames independientes definidos en el tercer bloque de código, por lo que solamente se explicará los procesos para la etnia indígena y para los demás simplemente se deberá replicar con los datos respectivos.
@@ -269,4 +292,38 @@ display(dataOutliersEdad.groupBy("etnia").agg(avg("ingreso_laboral")as "Ingreso 
 Para esta consulta usamos el mismo código de la consulta **Distribución de los Niveles de Instrucción según cada Etnia**, pero ahora usando el DataFrame **dataOutliersEdad**
 ```scala
 display(dataOutliersEdad.groupBy($"nivel_de_instruccion").pivot("etnia").count.sort("nivel_de_instruccion"))
+```
+## SQL
+Trabajando en **DataBricks** tenemos unas opciones sencillas para realizar consultas SQL.
+
+Para esto el primer paso es crear una tabla dinámica con nuestros datos y le asignamos un nombre que irá como parámetro 
+```scala
+dataProvCant.createOrReplaceTempView("EDU_TABLE")
+```
+Ahora, creada nuestra tabla es muy sencillo crear consultas SQL, solamente necesitamos escribir ```%sql``` sobre cada consulta y la tendremos 
+### Nombres de cada provincias junto a: el número de etnias que están presentes en esa provincia, el promedio del ingreso laboral anual de todos los registrados en dicha provincia y el número de registros que existen en ésta
+```scala
+%sql
+Select nomProvincia, count(DISTINCT etnia) , avg(ingreso_laboral * 12) , count(*)
+From EDU_TABLE
+GROUP BY nomProvincia
+ORDER BY 4;
+```
+### Nombre y cantidad de registros de cada provincia que tengan un ingreso laboral mayor a 20000 y se encuentren en el grupo de Profesionales científicos e intelectuales
+```scala
+%sql
+Select nomProvincia, count(*)
+From EDU_TABLE
+WHERE ingreso_laboral > 20000 AND grupo_ocupacion == "02 - Profesionales científicos e intelectuales"
+GROUP BY nomProvincia
+ORDER BY count(*);
+```
+### Grupo de ocupación y cantidad de registros de aquellos que se encuentran en las provincias de Pichincha o Guayas, con un nivel de instrucción de Post-grado y con un ingreso laboral mayor a 10000
+```scala
+%sql
+Select grupo_ocupacion, count(*)
+From EDU_TABLE
+WHERE (nomProvincia == "PICHINCHA" OR nomProvincia == "GUAYAS") AND nivel_de_instruccion == "10 - Post-grado" AND ingreso_laboral > 10000
+GROUP BY grupo_ocupacion
+ORDER BY count(*); 
 ```

@@ -294,3 +294,24 @@ En la etnia Blanco su cambio no es tan relevante la población de mujeres que pe
 <p align = "justify">
 Es notable que la etnia <b>MESTIZO</b>, tiene a población más alta de mujeres que pertenece a la rama de <b>Agricultura, ganadería caza y silvicultura y pesca</b>, por el contrario la etnia <b>Blanco</b> es que menor población de mujeres se ubica en esta rama de <b>Agricultura, ganadería caza y silvicultura y pesca</b>.
 </p>
+<h1 align = "center">CONSULTAS SQL</h1>
+<br clear="left"> 
+
+<p>
+<h3>Consulta 1 </h3>
+<p>Nombres de cada provincia junto a: el numero de etnias que estan presentes en esa provincia, el promedio del Ingreso laboral anual de todos los registros en dicha provincia y el nuemro de registros que existen en esta</p>
+<img src="https://github.com/Shomira/Proyecto-PAvanzada/blob/master/img/DocumentacionUsuarioFinal/consultaSQL-1.png" align="center">
+</p>
+
+<br clear="left"> 
+<p>
+<h3>Consulta 2 </h3>
+<p>Grupo de ocupacion y cantidad de registros de aquellos que se encuentran en las provincias de Pichincha o Guayas, con un nivel de instruccion de Post-Grado y con un ingreso laboral mayor a 10000</p>
+<img src="https://github.com/Shomira/Proyecto-PAvanzada/blob/master/img/DocumentacionUsuarioFinal/consultaSQL-2.png" align="center">
+</p>
+<br clear="left"> 
+<p>
+<h3>Consulta 3 </h3>
+<p>Nombre y cantidad de registros de cada provincia que tenga un ingreso laboral mayor a 20000 y se encuentra en el grupo de Profesionales científicos e intelectuales</p>
+<img src="https://github.com/Shomira/Proyecto-PAvanzada/blob/master/img/DocumentacionUsuarioFinal/consultaSQL-3.png" align="center">
+</p>
